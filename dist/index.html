@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf7fa">
+  <meta name="description" content="按平台和账号浏览 AI 每日资讯。">
+  <title>AI 每日资讯</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="sources.js"></script>
+  <script defer src="stories.js"></script>
+  <script defer src="gemini-feed.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#brief">
+      <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+      <h1>AI 每日资讯</h1>
+    </a>
+    <div class="header-status">
+      <button class="sync-button" id="show-sync" type="button" hidden>采集状态</button>
+      <span class="collection-badge">北京时间 <time id="local-date"></time></span>
+    </div>
+  </header>
+
+  <div class="workspace">
+    <button class="mobile-menu" type="button" aria-controls="account-sidebar" aria-expanded="false">
+      <span class="menu-icon" aria-hidden="true"></span> 浏览平台和账号
+    </button>
+    <aside class="sidebar" id="account-sidebar">
+      <nav aria-label="平台和账号">
+        <a href="#brief" id="home-link" class="home-link"><span class="list-icon" aria-hidden="true"></span>今日资讯</a>
+        <div class="sidebar-heading"><h2>信息平台</h2><span id="account-count"></span></div>
+        <div id="platform-menu"></div>
+      </nav>
+    </aside>
+
+    <main id="main" class="main">
+      <div class="main-inner">
+        <header class="content-heading">
+          <div>
+            <p class="context-label" id="feed-context">文章看板</p>
+            <h2 id="feed-title" tabindex="-1">今日资讯</h2>
+            <p class="content-note" id="feed-note">按平台汇总当天发布的已收录文章</p>
+          </div>
+          <div id="source-action"></div>
+        </header>
+
+        <section class="feed" aria-labelledby="feed-title">
+          <div class="feed-toolbar">
+            <div class="filters" id="news-filters" aria-label="资讯分类"></div>
+            <label class="search-field">
+              <span class="search-icon" aria-hidden="true"></span>
+              <input type="search" id="news-search" aria-label="搜索当前文章列表" placeholder="搜索文章">
+            </label>
+          </div>
+          <div class="table-heading">
+            <span>发布日期</span><span>文章</span><span id="feed-count" aria-live="polite"></span>
+          </div>
+          <div id="news-grid"></div>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <dialog id="detail" aria-labelledby="detail-title">
+    <form method="dialog" class="dialog-close"><button type="submit" aria-label="关闭">×</button></form>
+    <div id="detail-body"></div>
+  </dialog>
+  <dialog id="sync-dialog" aria-labelledby="sync-title">
+    <form method="dialog" class="dialog-close"><button type="submit" aria-label="关闭">×</button></form>
+    <h2 id="sync-title">采集状态</h2>
+    <p id="sync-time"></p>
+    <div id="sync-sources"></div>
+  </dialog>
+</body>
+</html>

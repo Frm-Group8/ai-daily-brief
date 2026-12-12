@@ -1,0 +1,61 @@
+name: Update the public AI dashboard
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+
+concurrency:
+  group: daily-brief-pages
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - run: python -m unittest discover -s scripts -p "test_*.py"
+      - run: node --check scripts/collect_public.cjs && node --check dist/app.js
+      - run: npx --no-install playwright install --with-deps chromium
+      - name: Collect sources
+        env:
+          X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          AUTHORIZED_FEEDS_JSON: ${{ secrets.AUTHORIZED_FEEDS_JSON }}
+        run: python scripts/collect.py
+      - name: Save new or updated article records
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- data/articles.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Update article archive"
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          fi
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: dist
+
+  deploy:
+    runs-on: ubuntu-latest
+    needs: collect
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy the refreshed dashboard
+        id: deployment
+        uses: actions/deploy-pages@v4

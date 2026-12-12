@@ -1,0 +1,8 @@
+/.reference-*
+/preview*.png
+/node_modules/
+/dist/live.json
+/dist/assets/hero.webp
+__pycache__/
+.env
+.env.*
