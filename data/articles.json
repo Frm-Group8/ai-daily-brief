@@ -1,5 +1,230 @@
 [
   {
+    "id": "source-7-a8f184d4d14423bb",
+    "sourceId": 7,
+    "category": "post",
+    "title": "This is why SpaceX had to rescue the astronauts",
+    "url": "https://x.com/elonmusk/status/2132503881372356832",
+    "publishedAt": "2026-12-14T15:51:59+00:00",
+    "date": "2026-12-14"
+  },
+  {
+    "id": "source-7-655ee6ea9212b5e1",
+    "sourceId": 7,
+    "category": "post",
+    "title": "Get @Starlink at your home or business",
+    "url": "https://x.com/elonmusk/status/2132501349380001919",
+    "publishedAt": "2026-12-14T15:41:56+00:00",
+    "date": "2026-12-14"
+  },
+  {
+    "id": "source-15-c357b94e1498afbf",
+    "sourceId": 15,
+    "category": "video",
+    "title": "Do it All with Devin — Charlie Meyer & Giovanni D'Antonio, Cognition",
+    "url": "https://www.youtube.com/watch?v=G5HSZdJKzCQ",
+    "publishedAt": "2026-12-14T14:00:26+00:00",
+    "date": "2026-12-14"
+  },
+  {
+    "id": "source-44-1828abb7ff1fa08e",
+    "sourceId": 44,
+    "category": "post",
+    "title": "大家都在用AI写代码，我们却用AI删掉了30万行代码",
+    "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649810914&idx=1&sn=96c511faf3048a85d0636c221519ad63",
+    "publishedAt": "2026-12-14T10:00:00+00:00",
+    "date": "2026-12-14"
+  },
+  {
+    "id": "source-14-803ba4b2f4e346a0",
+    "sourceId": 14,
+    "category": "video",
+    "title": "全球陷入国债危机，各国政府怎么救？",
+    "url": "https://www.youtube.com/watch?v=6YIsxfqqMiU",
+    "publishedAt": "2026-12-14T09:30:28+00:00",
+    "date": "2026-12-14"
+  },
+  {
+    "id": "source-38-fafc1d28ee78c147",
+    "sourceId": 38,
+    "category": "post",
+    "title": "Loop模型不需要Loop？国产3T大模型炸场！",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652748782&idx=1&sn=515e631a5eacab59324eb03856dc4cd3",
+    "publishedAt": "2026-12-14T08:43:00+00:00",
+    "date": "2026-12-14"
+  },
+  {
+    "id": "source-38-c5e33a83e2ca90cc",
+    "sourceId": 38,
+    "category": "post",
+    "title": "不靠喂题，全自动推进优化领域！北大推出前沿自主科研系统",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652748782&idx=3&sn=d970150fd3f9a9f4c5312ec25b1e79da",
+    "publishedAt": "2026-12-14T08:43:00+00:00",
+    "date": "2026-12-14"
+  },
+  {
+    "id": "source-38-4e08925855493bab",
+    "sourceId": 38,
+    "category": "post",
+    "title": "GPT-6.3 Astra刷新孪生素数猜想记录！",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652748782&idx=2&sn=0d53daae981506a7a75df0581b489523",
+    "publishedAt": "2026-12-14T08:43:00+00:00",
+    "date": "2026-12-14"
+  },
+  {
+    "id": "source-7-0883699e9ad0f91d",
+    "sourceId": 7,
+    "category": "post",
+    "title": "Token prices got way cheaper, but we're using so many more of them tha…",
+    "url": "https://x.com/elonmusk/status/2132372272425886191",
+    "publishedAt": "2026-12-14T07:09:01+00:00",
+    "date": "2026-12-14"
+  },
+  {
+    "id": "source-7-8627a6b8ba80ae25",
+    "sourceId": 7,
+    "category": "post",
+    "title": "Here's Tesla's new Roadster game. You can use your phone as the contro…",
+    "url": "https://x.com/elonmusk/status/2132371253801697337",
+    "publishedAt": "2026-12-14T07:04:59+00:00",
+    "date": "2026-12-14"
+  },
+  {
+    "id": "source-7-b25c67b7e9fcdb2f",
+    "sourceId": 7,
+    "category": "post",
+    "title": "Almost every day, a different founder reaches out to me privately to t…",
+    "url": "https://x.com/elonmusk/status/2132371163846516943",
+    "publishedAt": "2026-12-14T07:04:37+00:00",
+    "date": "2026-12-14"
+  },
+  {
+    "id": "source-7-a79687ae625162fa",
+    "sourceId": 7,
+    "category": "post",
+    "title": "Devastating images out of the Oxfordshire village Noke this morning as…",
+    "url": "https://x.com/elonmusk/status/2132370795611480550",
+    "publishedAt": "2026-12-14T07:03:09+00:00",
+    "date": "2026-12-14"
+  },
+  {
+    "id": "source-7-e61d25e32181e072",
+    "sourceId": 7,
+    "category": "post",
+    "title": "Terry Tao finally capitulated",
+    "url": "https://x.com/elonmusk/status/2132370326822506989",
+    "publishedAt": "2026-12-14T07:01:18+00:00",
+    "date": "2026-12-14"
+  },
+  {
+    "id": "source-7-f9f0fa336f9d7cb8",
+    "sourceId": 7,
+    "category": "post",
+    "title": "So if, hypothetically, you had transgressed the standards of utmost sc…",
+    "url": "https://x.com/elonmusk/status/2132368479105745353",
+    "publishedAt": "2026-12-14T06:53:57+00:00",
+    "date": "2026-12-14"
+  },
+  {
+    "id": "source-37-78900816101200e2",
+    "sourceId": 37,
+    "category": "post",
+    "title": "手猫推荐策略 Agent 的 RSI 框架设计与实践",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzAxNDEwNjk5OQ==&mid=2650547461&idx=1&sn=04f8fafafde012779c4cd08ec825370a",
+    "publishedAt": "2026-12-14T06:37:00+00:00",
+    "date": "2026-12-14"
+  },
+  {
+    "id": "source-7-7e0053a67a72734a",
+    "sourceId": 7,
+    "category": "post",
+    "title": "The airport curb will convert more people to robotaxis than any ad cam…",
+    "url": "https://x.com/elonmusk/status/2132362680761487643",
+    "publishedAt": "2026-12-14T06:30:55+00:00",
+    "date": "2026-12-14"
+  },
+  {
+    "id": "source-7-b41f89db2411542b",
+    "sourceId": 7,
+    "category": "post",
+    "title": "5 GW of solar can power 1 million Cybercabs, saving >2 billion gallons…",
+    "url": "https://x.com/elonmusk/status/2132362592261976539",
+    "publishedAt": "2026-12-14T06:30:34+00:00",
+    "date": "2026-12-14"
+  },
+  {
+    "id": "source-7-9006a93f58858cdf",
+    "sourceId": 7,
+    "category": "post",
+    "title": "We are in the Singularity",
+    "url": "https://x.com/elonmusk/status/2132360079894528453",
+    "publishedAt": "2026-12-14T06:20:35+00:00",
+    "date": "2026-12-14"
+  },
+  {
+    "id": "source-7-09bc6c61638cf313",
+    "sourceId": 7,
+    "category": "post",
+    "title": "Quick Sunday drive to the store, flip on NPR for a few minutes - and c…",
+    "url": "https://x.com/elonmusk/status/2132359708334080322",
+    "publishedAt": "2026-12-14T06:19:06+00:00",
+    "date": "2026-12-14"
+  },
+  {
+    "id": "source-7-291309ba35606d92",
+    "sourceId": 7,
+    "category": "post",
+    "title": "UPDATE: NBC 6 has deleted their misleading post on 𝕏 and updated their…",
+    "url": "https://x.com/elonmusk/status/2132359625122906532",
+    "publishedAt": "2026-12-14T06:18:46+00:00",
+    "date": "2026-12-14"
+  },
+  {
+    "id": "source-7-8ae76981d71c486a",
+    "sourceId": 7,
+    "category": "post",
+    "title": "Tesla Christmas/Holiday Update",
+    "url": "https://x.com/elonmusk/status/2132359523713376745",
+    "publishedAt": "2026-12-14T06:18:22+00:00",
+    "date": "2026-12-14"
+  },
+  {
+    "id": "source-7-8a52f8ecfb1a673e",
+    "sourceId": 7,
+    "category": "post",
+    "title": "Cybertruck leads reliability of all trucks, not just the EVs. No need …",
+    "url": "https://x.com/elonmusk/status/2132357824458223745",
+    "publishedAt": "2026-12-14T06:11:37+00:00",
+    "date": "2026-12-14"
+  },
+  {
+    "id": "source-7-be21343a2f8ceccf",
+    "sourceId": 7,
+    "category": "post",
+    "title": "Great game",
+    "url": "https://x.com/elonmusk/status/2132333253755609523",
+    "publishedAt": "2026-12-14T04:33:59+00:00",
+    "date": "2026-12-14"
+  },
+  {
+    "id": "source-7-2161b2204fef4108",
+    "sourceId": 7,
+    "category": "post",
+    "title": "Simulations all the way down until you reach the 1 bit universe",
+    "url": "https://x.com/elonmusk/status/2132323382628884840",
+    "publishedAt": "2026-12-14T03:54:45+00:00",
+    "date": "2026-12-14"
+  },
+  {
+    "id": "source-7-cde7068a894d273a",
+    "sourceId": 7,
+    "category": "post",
+    "title": "Access your Grok Bots from your Tesla!",
+    "url": "https://x.com/elonmusk/status/2132311336210035130",
+    "publishedAt": "2026-12-14T03:06:53+00:00",
+    "date": "2026-12-14"
+  },
+  {
     "id": "source-7-80c240606551497c",
     "sourceId": 7,
     "category": "post",
@@ -42,6 +267,15 @@
     "title": "Cyber Miami",
     "url": "https://x.com/elonmusk/status/2132275169418952805",
     "publishedAt": "2026-12-14T00:43:10+00:00",
+    "date": "2026-12-14"
+  },
+  {
+    "id": "source-45-4bc50504e96b8648",
+    "sourceId": 45,
+    "category": "post",
+    "title": "2026 JueJinXLab 年度大会｜AI 带来的新生意，12·26 深圳见",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247525659&idx=1&sn=6819a032b27fc0c1b9d4223d834f6230",
+    "publishedAt": "2026-12-14T00:30:00+00:00",
     "date": "2026-12-14"
   },
   {
@@ -303,6 +537,15 @@
     "title": "Keep the Harness, Own Your Inference — Francisco Javier Arceo, Baseten",
     "url": "https://www.youtube.com/watch?v=8qaJcrhTraA",
     "publishedAt": "2026-12-13T14:00:29+00:00",
+    "date": "2026-12-13"
+  },
+  {
+    "id": "source-36-707c7d4c0bc845a1",
+    "sourceId": 36,
+    "category": "post",
+    "title": "MiniMax 订阅上线 DeepSeek Flash，为开发者提供极致体验",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzE5MTA3NzcxMQ==&mid=2247489481&idx=1&sn=1feea220d2e1f16ad11e5106958cfbac",
+    "publishedAt": "2026-12-13T08:04:00+00:00",
     "date": "2026-12-13"
   },
   {
