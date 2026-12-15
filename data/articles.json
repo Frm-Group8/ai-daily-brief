@@ -1,5 +1,437 @@
 [
   {
+    "id": "source-45-e1f5836ce37eb815",
+    "sourceId": 45,
+    "category": "post",
+    "title": "用豆包工作剪视频：火山引擎 AI MediaKit Skill 让剪辑更轻松",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247525541&idx=1&sn=c7b59fe9c5be553c99cd9a634f195e23",
+    "publishedAt": "2026-12-15T10:30:00+00:00",
+    "date": "2026-12-15"
+  },
+  {
+    "id": "source-38-d19f145bb46f01c5",
+    "sourceId": 38,
+    "category": "post",
+    "title": "全球双榜夺冠！中国AI视频杀出超级黑马，60秒大片无需拼接",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652749042&idx=1&sn=a1b858c3085b900b96d0358c7851c63b",
+    "publishedAt": "2026-12-15T08:15:00+00:00",
+    "date": "2026-12-15"
+  },
+  {
+    "id": "source-38-1fa4bf8b98c49d0e",
+    "sourceId": 38,
+    "category": "post",
+    "title": "陶哲轩：人类不再是智力宇宙的中心，AI掀起认知哥白尼革命",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652749042&idx=2&sn=6db7bf835d9b7a7453bb891f63200ef4",
+    "publishedAt": "2026-12-15T08:15:00+00:00",
+    "date": "2026-12-15"
+  },
+  {
+    "id": "source-38-16f8215c25a6fa9b",
+    "sourceId": 38,
+    "category": "post",
+    "title": "记录正确，执行未必安全！港科大、UIUC团队揭示「Agent安全盲区」",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652749042&idx=3&sn=4c3f986f243dc779f6650a226fe83747",
+    "publishedAt": "2026-12-15T08:15:00+00:00",
+    "date": "2026-12-15"
+  },
+  {
+    "id": "source-7-515e3e542b4995df",
+    "sourceId": 7,
+    "category": "post",
+    "title": "Make and manage apps with Grok @Bot",
+    "url": "https://x.com/elonmusk/status/2132729718835425443",
+    "publishedAt": "2026-12-15T06:49:23+00:00",
+    "date": "2026-12-15"
+  },
+  {
+    "id": "source-7-9dd6e3e4a1b9c9db",
+    "sourceId": 7,
+    "category": "post",
+    "title": "Remember when the left was saying that Elon Musk could solve world hun…",
+    "url": "https://x.com/elonmusk/status/2132729236146577832",
+    "publishedAt": "2026-12-15T06:47:28+00:00",
+    "date": "2026-12-15"
+  },
+  {
+    "id": "source-7-538252f569deeb28",
+    "sourceId": 7,
+    "category": "post",
+    "title": "Elon Musk at TED in 2013, when asked \"most American electricity comes …",
+    "url": "https://x.com/elonmusk/status/2132723624620720302",
+    "publishedAt": "2026-12-15T06:25:10+00:00",
+    "date": "2026-12-15"
+  },
+  {
+    "id": "source-7-bc2890916003d55d",
+    "sourceId": 7,
+    "category": "post",
+    "title": "UNBELIEVABLE WHAT LOS ANGELES IS TURNING INTO. Four armed men kicked d…",
+    "url": "https://x.com/elonmusk/status/2132722149278326870",
+    "publishedAt": "2026-12-15T06:19:19+00:00",
+    "date": "2026-12-15"
+  },
+  {
+    "id": "source-7-e1f699d9576ef262",
+    "sourceId": 7,
+    "category": "post",
+    "title": "From the before times",
+    "url": "https://x.com/elonmusk/status/2132720265662488823",
+    "publishedAt": "2026-12-15T06:11:50+00:00",
+    "date": "2026-12-15"
+  },
+  {
+    "id": "source-7-24973cd836f52856",
+    "sourceId": 7,
+    "category": "post",
+    "title": "True",
+    "url": "https://x.com/elonmusk/status/2132716968897634747",
+    "publishedAt": "2026-12-15T05:58:44+00:00",
+    "date": "2026-12-15"
+  },
+  {
+    "id": "source-7-560dc4856cd50d79",
+    "sourceId": 7,
+    "category": "post",
+    "title": "🚨🚨🚨 \"The anti-data-center movement is a Communist plot sounds like som…",
+    "url": "https://x.com/elonmusk/status/2132715359912292726",
+    "publishedAt": "2026-12-15T05:52:20+00:00",
+    "date": "2026-12-15"
+  },
+  {
+    "id": "source-7-88c9a291934ea968",
+    "sourceId": 7,
+    "category": "post",
+    "title": "On the fence? Tesla has Grok (and now Grok Bots) Siri can take a perma…",
+    "url": "https://x.com/elonmusk/status/2132711515870711960",
+    "publishedAt": "2026-12-15T05:37:03+00:00",
+    "date": "2026-12-15"
+  },
+  {
+    "id": "source-7-3fe5374fbc4ca400",
+    "sourceId": 7,
+    "category": "post",
+    "title": "Interesting experience today taking Cybercab in Austin. It was 5:30pm …",
+    "url": "https://x.com/elonmusk/status/2132705171834810864",
+    "publishedAt": "2026-12-15T05:11:51+00:00",
+    "date": "2026-12-15"
+  },
+  {
+    "id": "source-3-b212d0041677c817",
+    "sourceId": 3,
+    "category": "post",
+    "title": "free yourself from your keyboard and mouse",
+    "url": "https://x.com/gdb/status/2132670615970824583",
+    "publishedAt": "2026-12-15T02:54:32+00:00",
+    "date": "2026-12-15"
+  },
+  {
+    "id": "source-6-c516eac6e882d19b",
+    "sourceId": 6,
+    "category": "post",
+    "title": "This is a fascinating experiment by @miu21590! Really proud of Neon's …",
+    "url": "https://x.com/demishassabis/status/2132667128998174833",
+    "publishedAt": "2026-12-15T02:40:41+00:00",
+    "date": "2026-12-15"
+  },
+  {
+    "id": "source-3-8231a6bda663ac0a",
+    "sourceId": 3,
+    "category": "post",
+    "title": "grateful for our partnership with Oracle",
+    "url": "https://x.com/gdb/status/2132627792122741180",
+    "publishedAt": "2026-12-15T00:04:22+00:00",
+    "date": "2026-12-15"
+  },
+  {
+    "id": "source-7-fd55a492dbe159aa",
+    "sourceId": 7,
+    "category": "post",
+    "title": "Exactly! Automotive engines have extremely constrained mass & volume c…",
+    "url": "https://x.com/elonmusk/status/2132618050448863713",
+    "publishedAt": "2026-12-14T23:25:40+00:00",
+    "date": "2026-12-15"
+  },
+  {
+    "id": "source-7-42b021644920c6e4",
+    "sourceId": 7,
+    "category": "post",
+    "title": "Robotaxis need a daily charge with dependable, low capex, low opex inf…",
+    "url": "https://x.com/elonmusk/status/2132615952642777309",
+    "publishedAt": "2026-12-14T23:17:19+00:00",
+    "date": "2026-12-15"
+  },
+  {
+    "id": "source-7-7fde91aa690c20a6",
+    "sourceId": 7,
+    "category": "post",
+    "title": "The best agent interface, @bot, now supported by the best deployment i…",
+    "url": "https://x.com/elonmusk/status/2132615496201638383",
+    "publishedAt": "2026-12-14T23:15:31+00:00",
+    "date": "2026-12-15"
+  },
+  {
+    "id": "source-7-6641b5523cce2226",
+    "sourceId": 7,
+    "category": "post",
+    "title": "Almost no one has done the very basic calculations that clearly show a…",
+    "url": "https://x.com/elonmusk/status/2132615448730509378",
+    "publishedAt": "2026-12-14T23:15:19+00:00",
+    "date": "2026-12-15"
+  },
+  {
+    "id": "source-3-180434b65fdeb6d1",
+    "sourceId": 3,
+    "category": "post",
+    "title": "skydive for unlocking human potential and empowerment",
+    "url": "https://x.com/gdb/status/2132610251832832235",
+    "publishedAt": "2026-12-14T22:54:40+00:00",
+    "date": "2026-12-15"
+  },
+  {
+    "id": "source-7-18b0650a5dfc20ef",
+    "sourceId": 7,
+    "category": "post",
+    "title": "The Hunt begins here. The Lord of the Rings: The Hunt for Gollum - onl…",
+    "url": "https://x.com/elonmusk/status/2132608947328573682",
+    "publishedAt": "2026-12-14T22:49:29+00:00",
+    "date": "2026-12-15"
+  },
+  {
+    "id": "source-7-3ac67bfad2a3bd86",
+    "sourceId": 7,
+    "category": "post",
+    "title": "Many people are still under the false impression that China is increas…",
+    "url": "https://x.com/elonmusk/status/2132607433767895185",
+    "publishedAt": "2026-12-14T22:43:28+00:00",
+    "date": "2026-12-15"
+  },
+  {
+    "id": "source-7-db94a7f6864270cb",
+    "sourceId": 7,
+    "category": "post",
+    "title": "@PhiPho @tphuang New electricity is primarily solar. Coal is flat (dow…",
+    "url": "https://x.com/elonmusk/status/2132605482304987227",
+    "publishedAt": "2026-12-14T22:35:43+00:00",
+    "date": "2026-12-15"
+  },
+  {
+    "id": "source-7-e9a6824b4cf2fcd8",
+    "sourceId": 7,
+    "category": "post",
+    "title": "Next flight will aim to catch both booster & ship",
+    "url": "https://x.com/elonmusk/status/2132602904376680898",
+    "publishedAt": "2026-12-14T22:25:28+00:00",
+    "date": "2026-12-15"
+  },
+  {
+    "id": "source-3-dc380ed4cacadb5e",
+    "sourceId": 3,
+    "category": "post",
+    "title": "No more work tab! The best UI is no UI.",
+    "url": "https://x.com/gdb/status/2132598117719851218",
+    "publishedAt": "2026-12-14T22:06:27+00:00",
+    "date": "2026-12-15"
+  },
+  {
+    "id": "source-7-fc14914dedde5f45",
+    "sourceId": 7,
+    "category": "post",
+    "title": "SpaceX just announced Starship Flight 16 is targeting launch as early …",
+    "url": "https://x.com/elonmusk/status/2132590520517964085",
+    "publishedAt": "2026-12-14T21:36:16+00:00",
+    "date": "2026-12-15"
+  },
+  {
+    "id": "source-2-e32b6c7ec4fc2a24",
+    "sourceId": 2,
+    "category": "post",
+    "title": "Skydive is very fast and when it works well you feel like a superhero.…",
+    "url": "https://x.com/sama/status/2132570430586376613",
+    "publishedAt": "2026-12-14T20:16:26+00:00",
+    "date": "2026-12-15"
+  },
+  {
+    "id": "source-15-3c2ca5f3b99fdae3",
+    "sourceId": 15,
+    "category": "video",
+    "title": "Multiplayer Software Factories — Patrick Debois, Tessl",
+    "url": "https://www.youtube.com/watch?v=jff02Et8VvA",
+    "publishedAt": "2026-12-14T20:00:04+00:00",
+    "date": "2026-12-15"
+  },
+  {
+    "id": "source-3-34ca2d6efeb6d7a5",
+    "sourceId": 3,
+    "category": "post",
+    "title": "skydive is fast, realtime computer use. it feels like a human-first wa…",
+    "url": "https://x.com/gdb/status/2132558714838389209",
+    "publishedAt": "2026-12-14T19:29:53+00:00",
+    "date": "2026-12-15"
+  },
+  {
+    "id": "source-7-b8f1afafaecb6951",
+    "sourceId": 7,
+    "category": "post",
+    "title": "Progressives complain about @elonmusk's wealth. But Musk creates thing…",
+    "url": "https://x.com/elonmusk/status/2132558683955716546",
+    "publishedAt": "2026-12-14T19:29:45+00:00",
+    "date": "2026-12-15"
+  },
+  {
+    "id": "source-7-efecdbf61c8c5988",
+    "sourceId": 7,
+    "category": "post",
+    "title": "Grok seeing dramatically improved loss curves in-line with what we hav…",
+    "url": "https://x.com/elonmusk/status/2132557938967601219",
+    "publishedAt": "2026-12-14T19:26:48+00:00",
+    "date": "2026-12-15"
+  },
+  {
+    "id": "source-7-97ba8ac8745e7c48",
+    "sourceId": 7,
+    "category": "post",
+    "title": "BREAKING: SpaceX is now shipping Starlink Mini 2 to its first U.S. cus…",
+    "url": "https://x.com/elonmusk/status/2132557645722583113",
+    "publishedAt": "2026-12-14T19:25:38+00:00",
+    "date": "2026-12-15"
+  },
+  {
+    "id": "source-2-75088444ebbd1916",
+    "sourceId": 2,
+    "category": "post",
+    "title": "This is not our Christmas present, but I am nonetheless very very happ…",
+    "url": "https://x.com/sama/status/2132547936395403413",
+    "publishedAt": "2026-12-14T18:47:03+00:00",
+    "date": "2026-12-15"
+  },
+  {
+    "id": "source-7-0a20fd43d2e65427",
+    "sourceId": 7,
+    "category": "post",
+    "title": "This still has old Model S/X cars in the mix. Tesla maintenance cost t…",
+    "url": "https://x.com/elonmusk/status/2132544101979664398",
+    "publishedAt": "2026-12-14T18:31:49+00:00",
+    "date": "2026-12-15"
+  },
+  {
+    "id": "source-6-9b3c9edb7cca71f4",
+    "sourceId": 6,
+    "category": "post",
+    "title": "Big step towards the vision of a universal assistant! The new @GeminiA…",
+    "url": "https://x.com/demishassabis/status/2132537798754267231",
+    "publishedAt": "2026-12-14T18:06:46+00:00",
+    "date": "2026-12-15"
+  },
+  {
+    "id": "source-3-b9b959a767c7b92d",
+    "sourceId": 3,
+    "category": "post",
+    "title": "join us for a livestream 11a PT. very very excited about this one:",
+    "url": "https://x.com/gdb/status/2132526157287547213",
+    "publishedAt": "2026-12-14T17:20:30+00:00",
+    "date": "2026-12-15"
+  },
+  {
+    "id": "source-7-f6257a9496811272",
+    "sourceId": 7,
+    "category": "post",
+    "title": "This week marks the anniversaries of two films on which I had the grea…",
+    "url": "https://x.com/elonmusk/status/2132522626128236823",
+    "publishedAt": "2026-12-14T17:06:29+00:00",
+    "date": "2026-12-15"
+  },
+  {
+    "id": "source-7-66f46ecdd37ee6bb",
+    "sourceId": 7,
+    "category": "post",
+    "title": "Tesla Cybertruck owner says built-in cameras helped her challenge an o…",
+    "url": "https://x.com/elonmusk/status/2132521176098283868",
+    "publishedAt": "2026-12-14T17:00:43+00:00",
+    "date": "2026-12-15"
+  },
+  {
+    "id": "source-7-03b5a911a5f8762c",
+    "sourceId": 7,
+    "category": "post",
+    "title": "Interesting",
+    "url": "https://x.com/elonmusk/status/2132521024709161288",
+    "publishedAt": "2026-12-14T17:00:07+00:00",
+    "date": "2026-12-15"
+  },
+  {
+    "id": "gemini-f8f889064aa8048c",
+    "category": "product",
+    "sourceId": 22,
+    "date": "2026-12-15",
+    "publishedAt": "2026-12-14T17:00:00+00:00",
+    "title": "The biggest upgrade to Gemini Live yet",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/"
+  },
+  {
+    "id": "gemini-5326e922b692b09c",
+    "category": "product",
+    "sourceId": 22,
+    "date": "2026-12-15",
+    "publishedAt": "2026-12-14T17:00:00+00:00",
+    "title": "Meet the new Gemini agent, built to stay steps ahead",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+  },
+  {
+    "id": "source-7-cfc89c6fddfbaa8e",
+    "sourceId": 7,
+    "category": "post",
+    "title": "Looping = looped transformer architecture. Instead of running unique l…",
+    "url": "https://x.com/elonmusk/status/2132520697763439030",
+    "publishedAt": "2026-12-14T16:58:49+00:00",
+    "date": "2026-12-15"
+  },
+  {
+    "id": "source-7-4f69a1c0f1e36374",
+    "sourceId": 7,
+    "category": "post",
+    "title": "NASA commander Butch Wilmore was flying Boeing's $4.2 billion Starline…",
+    "url": "https://x.com/elonmusk/status/2132519013670420525",
+    "publishedAt": "2026-12-14T16:52:07+00:00",
+    "date": "2026-12-15"
+  },
+  {
+    "id": "source-7-a1c56196caf7f431",
+    "sourceId": 7,
+    "category": "post",
+    "title": "This is why SpaceX had to rescue the astronauts",
+    "url": "https://x.com/elonmusk/status/2132518981713940772",
+    "publishedAt": "2026-12-14T16:52:00+00:00",
+    "date": "2026-12-15"
+  },
+  {
+    "id": "source-7-654c18ff402c0a41",
+    "sourceId": 7,
+    "category": "post",
+    "title": "In 1974, Arthur Laffer drew a curve on a napkin that would influence A…",
+    "url": "https://x.com/elonmusk/status/2132517999147958444",
+    "publishedAt": "2026-12-14T16:48:05+00:00",
+    "date": "2026-12-15"
+  },
+  {
+    "id": "source-7-c57791938e99de34",
+    "sourceId": 7,
+    "category": "post",
+    "title": "Cleanup is complete at the Starbase supercomputer campus, where portio…",
+    "url": "https://x.com/elonmusk/status/2132515989602619884",
+    "publishedAt": "2026-12-14T16:40:06+00:00",
+    "date": "2026-12-15"
+  },
+  {
+    "id": "source-2-eb37670e010cc639",
+    "sourceId": 2,
+    "category": "post",
+    "title": "got some magic for you today!",
+    "url": "https://x.com/sama/status/2132515465570419164",
+    "publishedAt": "2026-12-14T16:38:01+00:00",
+    "date": "2026-12-15"
+  },
+  {
     "id": "source-7-a8f184d4d14423bb",
     "sourceId": 7,
     "category": "post",
@@ -24,6 +456,15 @@
     "title": "Do it All with Devin — Charlie Meyer & Giovanni D'Antonio, Cognition",
     "url": "https://www.youtube.com/watch?v=G5HSZdJKzCQ",
     "publishedAt": "2026-12-14T14:00:26+00:00",
+    "date": "2026-12-14"
+  },
+  {
+    "id": "source-34-ad89f8d12606f1d4",
+    "sourceId": 34,
+    "category": "post",
+    "title": "DeepSeek V4.1 Flash 进阶更新：自主执行，一步到位",
+    "url": "https://mp.weixin.qq.com/s?__biz=Mzk0OTYwNzc3NQ==&mid=2247486010&idx=1&sn=3ee99b7f429f8da832433dd49cc7b9aa",
+    "publishedAt": "2026-12-14T12:05:00+00:00",
     "date": "2026-12-14"
   },
   {
@@ -204,6 +645,42 @@
     "title": "Great game",
     "url": "https://x.com/elonmusk/status/2132333253755609523",
     "publishedAt": "2026-12-14T04:33:59+00:00",
+    "date": "2026-12-14"
+  },
+  {
+    "id": "source-43-f1134c321264ab1e",
+    "sourceId": 43,
+    "category": "post",
+    "title": "网易有道张艺：AI产品竞争正在向意图入口前移，语音交互将在未来两三年迎来关键拐点｜MEET2027",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247970035&idx=2&sn=8ed592c511118ed5823bd89faa34f1f2",
+    "publishedAt": "2026-12-14T04:09:00+00:00",
+    "date": "2026-12-14"
+  },
+  {
+    "id": "source-43-c5998ccc22521cfd",
+    "sourceId": 43,
+    "category": "post",
+    "title": "大模型可以定向删除危险知识了！通用能力保留91%以上，微调后依然有效",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247970035&idx=3&sn=d110d996263bcc94b3cd522dccbcdfb2",
+    "publishedAt": "2026-12-14T04:09:00+00:00",
+    "date": "2026-12-14"
+  },
+  {
+    "id": "source-43-950ba8efa80f6324",
+    "sourceId": 43,
+    "category": "post",
+    "title": "2万+大学生涌入CANN开源社区搞开发",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247970035&idx=1&sn=86b9f2efa5857d6639192528ef80b226",
+    "publishedAt": "2026-12-14T04:09:00+00:00",
+    "date": "2026-12-14"
+  },
+  {
+    "id": "source-43-0e4004e985b15a86",
+    "sourceId": 43,
+    "category": "post",
+    "title": "量子位编辑作者招聘",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247970035&idx=4&sn=b5b1e3ebe493908178d45bb791477960",
+    "publishedAt": "2026-12-14T04:09:00+00:00",
     "date": "2026-12-14"
   },
   {
@@ -502,6 +979,17 @@
     "url": "https://x.com/elonmusk/status/2132184521164353797",
     "publishedAt": "2026-12-13T18:42:58+00:00",
     "date": "2026-12-14"
+  },
+  {
+    "id": "source-8-c59d51c964697452",
+    "sourceId": 8,
+    "category": "post",
+    "title": "Alexandr Wang 的 X 动态 · 00:54",
+    "url": "https://x.com/alexandr_wang/status/2132157242015400331",
+    "publishedAt": "2026-12-13T16:54:34.719000+00:00",
+    "date": "2026-12-14",
+    "detail": "Latent Space 公开报道引用了这条动态。时间按原帖编号换算，点击原文可查看完整内容。",
+    "referenceUrl": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/"
   },
   {
     "id": "source-7-1523f514795220ae",
