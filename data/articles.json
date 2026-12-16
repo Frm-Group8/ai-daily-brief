@@ -1,5 +1,131 @@
 [
   {
+    "id": "source-2-b282e1c25b874c87",
+    "sourceId": 2,
+    "category": "post",
+    "title": "(And several hundred dollars of spend authorization on your credit car…",
+    "url": "https://x.com/sama/status/2133338224638742597",
+    "publishedAt": "2026-12-16T23:07:22+00:00",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "source-2-38da5fee461b271c",
+    "sourceId": 2,
+    "category": "post",
+    "title": "We were promised flying cars, so we made 6.3 astra which can make you …",
+    "url": "https://x.com/sama/status/2133338112294302061",
+    "publishedAt": "2026-12-16T23:06:56+00:00",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "source-2-e2f31122f86341b6",
+    "sourceId": 2,
+    "category": "post",
+    "title": "Tweet",
+    "url": "https://x.com/sama/status/2133329653511401622",
+    "publishedAt": "2026-12-16T22:33:19+00:00",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "source-3-442ed15589695f44",
+    "sourceId": 3,
+    "category": "post",
+    "title": "gpt-6.3 astra is incredibly good at economically useful tasks",
+    "url": "https://x.com/gdb/status/2133327061813186900",
+    "publishedAt": "2026-12-16T22:23:01+00:00",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "source-15-efb2eb6da476122f",
+    "sourceId": 15,
+    "category": "video",
+    "title": "Hands-on Gitar: An AI Code Verification Agent for Your CI — Taylor Luttrell-Williams, Sonar",
+    "url": "https://www.youtube.com/watch?v=d9EXwn1Eshs",
+    "publishedAt": "2026-12-16T20:00:29+00:00",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "source-7-910abae927d89627",
+    "sourceId": 7,
+    "category": "post",
+    "title": "A phenomenon we've seen in predictions made by mathematicians over the…",
+    "url": "https://x.com/elonmusk/status/2133287494242422925",
+    "publishedAt": "2026-12-16T19:45:47+00:00",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "source-7-26cf42921a824b9c",
+    "sourceId": 7,
+    "category": "post",
+    "title": "I know I would be banned by now if Elon never bought Twitter and turne…",
+    "url": "https://x.com/elonmusk/status/2133287260326174852",
+    "publishedAt": "2026-12-16T19:44:52+00:00",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "source-7-4f9a45b286c68428",
+    "sourceId": 7,
+    "category": "post",
+    "title": "🇬🇧 “The only man they arrested was my father” A Rotherham Pakistani gr…",
+    "url": "https://x.com/elonmusk/status/2133270824677462294",
+    "publishedAt": "2026-12-16T18:39:33+00:00",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "source-7-57481a816e906ba7",
+    "sourceId": 7,
+    "category": "post",
+    "title": "The world in 2027 will be even wilder",
+    "url": "https://x.com/elonmusk/status/2133269709105860750",
+    "publishedAt": "2026-12-16T18:35:07+00:00",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "source-7-2810363d28a2f80d",
+    "sourceId": 7,
+    "category": "post",
+    "title": "Gemini Titanium is our new frontier cybersecurity model with state-of-…",
+    "url": "https://x.com/elonmusk/status/2133264159555068278",
+    "publishedAt": "2026-12-16T18:13:04+00:00",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "source-7-36dfe5c69bb64154",
+    "sourceId": 7,
+    "category": "post",
+    "title": "Neuralink",
+    "url": "https://x.com/elonmusk/status/2133264056345878737",
+    "publishedAt": "2026-12-16T18:12:39+00:00",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "source-7-96d6ed43a919fe6e",
+    "sourceId": 7,
+    "category": "post",
+    "title": "The SNL sketch that never happened 😂 https://m.youtube.com/watch?v=Qg0…",
+    "url": "https://x.com/elonmusk/status/2133261160518738018",
+    "publishedAt": "2026-12-16T18:01:09+00:00",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "source-7-58831a2654f1ca72",
+    "sourceId": 7,
+    "category": "post",
+    "title": "Grok @Bot upgrades",
+    "url": "https://x.com/elonmusk/status/2133257002264740287",
+    "publishedAt": "2026-12-16T17:44:37+00:00",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "source-7-ba7e3e7fd572340d",
+    "sourceId": 7,
+    "category": "post",
+    "title": "I don’t get everything right (no one does!) but the work the team has …",
+    "url": "https://x.com/elonmusk/status/2133256343591231603",
+    "publishedAt": "2026-12-16T17:42:00+00:00",
+    "date": "2026-12-17"
+  },
+  {
     "id": "source-7-b7faa5430d5c968f",
     "sourceId": 7,
     "category": "post",
@@ -141,6 +267,51 @@
     "title": "Alex used to build with his hands. Now, after suffering a spinal cord …",
     "url": "https://x.com/elonmusk/status/2133146055458128158",
     "publishedAt": "2026-12-16T10:23:46+00:00",
+    "date": "2026-12-16"
+  },
+  {
+    "id": "source-43-d1a228f4fc210ffa",
+    "sourceId": 43,
+    "category": "post",
+    "title": "算力资源极致利用、超节点驱动高效Token 工厂、后训练嵌入场景，AI Infra换打法了｜中科类脑常峰@MEET2027",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247970791&idx=2&sn=0db2d9d0b86d7881e21c20f931bb6e77",
+    "publishedAt": "2026-12-16T10:05:00+00:00",
+    "date": "2026-12-16"
+  },
+  {
+    "id": "source-43-886f7e7730e52d43",
+    "sourceId": 43,
+    "category": "post",
+    "title": "李连杰，已经在用Seedance 2.6了！",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247970791&idx=1&sn=18b252b8e644c5c6fa558909ab6f1c8f",
+    "publishedAt": "2026-12-16T10:05:00+00:00",
+    "date": "2026-12-16"
+  },
+  {
+    "id": "source-43-829651449150f179",
+    "sourceId": 43,
+    "category": "post",
+    "title": "清华博士后单人论文刷屏！37页详解椭圆曲线密码学核心难题",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247970791&idx=3&sn=968ca5fcf9e27d2097cf34af718ac56f",
+    "publishedAt": "2026-12-16T10:05:00+00:00",
+    "date": "2026-12-16"
+  },
+  {
+    "id": "source-43-5d364fbf89c2917c",
+    "sourceId": 43,
+    "category": "post",
+    "title": "量子位编辑作者招聘",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247970791&idx=5&sn=4ae27eddcb4ca8dd61d63b7b32612e85",
+    "publishedAt": "2026-12-16T10:05:00+00:00",
+    "date": "2026-12-16"
+  },
+  {
+    "id": "source-43-324a72d5952d3798",
+    "sourceId": 43,
+    "category": "post",
+    "title": "不用再给每个运行环境写一遍脚本！上交大开源工具把Agent采集、评分、数据导出连成了一条线",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247970791&idx=4&sn=85a2ea4c0012572a4b1605dbb3d25e15",
+    "publishedAt": "2026-12-16T10:05:00+00:00",
     "date": "2026-12-16"
   },
   {
@@ -303,6 +474,15 @@
     "title": "@saltyAom on a more serious note, i very much agree this is what techn…",
     "url": "https://x.com/sama/status/2133009933968740546",
     "publishedAt": "2026-12-16T01:22:52+00:00",
+    "date": "2026-12-16"
+  },
+  {
+    "id": "source-2-e53dcad7b1f943b8",
+    "sourceId": 2,
+    "category": "post",
+    "title": "@saltyAom",
+    "url": "https://x.com/sama/status/2133009566463848936",
+    "publishedAt": "2026-12-16T01:21:24+00:00",
     "date": "2026-12-16"
   },
   {
@@ -1232,7 +1412,7 @@
     "title": "OpenAI API 更新日志 · 12.15",
     "url": "https://developers.openai.com/api/docs/changelog",
     "date": "2026-12-15",
-    "detail": "官方更新日志收录了这个日期的 1 项变更，打开原文可查看完整条目。"
+    "detail": "官方更新日志收录了这个日期的 2 项变更，打开原文可查看完整条目。"
   },
   {
     "id": "source-7-a8f184d4d14423bb",
