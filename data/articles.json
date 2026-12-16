@@ -1,5 +1,311 @@
 [
   {
+    "id": "source-7-b7faa5430d5c968f",
+    "sourceId": 7,
+    "category": "post",
+    "title": "About Neuralink",
+    "url": "https://x.com/elonmusk/status/2133235475754500318",
+    "publishedAt": "2026-12-16T16:19:05+00:00",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "source-7-976aeb661328f335",
+    "sourceId": 7,
+    "category": "post",
+    "title": "I first met Charlie Munger around 2009, when he invited me to lunch at…",
+    "url": "https://x.com/elonmusk/status/2133234026949595541",
+    "publishedAt": "2026-12-16T16:13:20+00:00",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "source-7-dbcfcb6d81abc421",
+    "sourceId": 7,
+    "category": "post",
+    "title": "True",
+    "url": "https://x.com/elonmusk/status/2133231427001167943",
+    "publishedAt": "2026-12-16T16:03:00+00:00",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "source-7-b703a3feaf8f1334",
+    "sourceId": 7,
+    "category": "post",
+    "title": "Agents will drive communication bandwidth requirements up by >1000X. B…",
+    "url": "https://x.com/elonmusk/status/2133230161286049800",
+    "publishedAt": "2026-12-16T15:57:58+00:00",
+    "date": "2026-12-16"
+  },
+  {
+    "id": "source-7-c19185e21af841d8",
+    "sourceId": 7,
+    "category": "post",
+    "title": "TUI Tip: Grok Build supports /goal Use it to give concrete outcomes fo…",
+    "url": "https://x.com/elonmusk/status/2133229690563493996",
+    "publishedAt": "2026-12-16T15:56:06+00:00",
+    "date": "2026-12-16"
+  },
+  {
+    "id": "source-7-6fb013e7fc8e69d4",
+    "sourceId": 7,
+    "category": "post",
+    "title": "Last night, @poteto's 4.5-hour stream was a masterclass in building wi…",
+    "url": "https://x.com/elonmusk/status/2133229639896326248",
+    "publishedAt": "2026-12-16T15:55:54+00:00",
+    "date": "2026-12-16"
+  },
+  {
+    "id": "source-7-c7958ab41d905a3c",
+    "sourceId": 7,
+    "category": "post",
+    "title": "Is this really happening ?",
+    "url": "https://x.com/elonmusk/status/2133228769729257814",
+    "publishedAt": "2026-12-16T15:52:26+00:00",
+    "date": "2026-12-16"
+  },
+  {
+    "id": "source-7-ce52f8a58a84b020",
+    "sourceId": 7,
+    "category": "post",
+    "title": "I’m grateful to Elon and the whole Neuralink team for helping me get b…",
+    "url": "https://x.com/elonmusk/status/2133228522890264886",
+    "publishedAt": "2026-12-16T15:51:27+00:00",
+    "date": "2026-12-16"
+  },
+  {
+    "id": "source-7-309e7d1343feab03",
+    "sourceId": 7,
+    "category": "post",
+    "title": "Cool",
+    "url": "https://x.com/elonmusk/status/2133228421266522448",
+    "publishedAt": "2026-12-16T15:51:03+00:00",
+    "date": "2026-12-16"
+  },
+  {
+    "id": "source-7-56d28373d56bdc67",
+    "sourceId": 7,
+    "category": "post",
+    "title": "That's 30% more usage for more tasks!",
+    "url": "https://x.com/elonmusk/status/2133228211089866975",
+    "publishedAt": "2026-12-16T15:50:13+00:00",
+    "date": "2026-12-16"
+  },
+  {
+    "id": "source-7-a1b2dfc1ef6764d7",
+    "sourceId": 7,
+    "category": "post",
+    "title": "True",
+    "url": "https://x.com/elonmusk/status/2133227361999213027",
+    "publishedAt": "2026-12-16T15:46:51+00:00",
+    "date": "2026-12-16"
+  },
+  {
+    "id": "source-7-0f6afa174ad7ad2b",
+    "sourceId": 7,
+    "category": "post",
+    "title": "Today I learned that one of the biggest bottlenecks in studying ancien…",
+    "url": "https://x.com/elonmusk/status/2133226586359083448",
+    "publishedAt": "2026-12-16T15:43:46+00:00",
+    "date": "2026-12-16"
+  },
+  {
+    "id": "source-13-62784e1248ee77a6",
+    "sourceId": 13,
+    "category": "video",
+    "title": "卖芯片、开放模型、再战Office：亚马逊云科技的AI新生意｜探展re:Invent 2026",
+    "url": "https://www.youtube.com/watch?v=q1nro25M6wI",
+    "publishedAt": "2026-12-16T15:30:22+00:00",
+    "date": "2026-12-16"
+  },
+  {
+    "id": "source-15-4c5694cb818d60ee",
+    "sourceId": 15,
+    "category": "video",
+    "title": "Build Your First Kiro Crew App — Arundeep Nagaraj & Dan Kiuna, AWS",
+    "url": "https://www.youtube.com/watch?v=5jxA7FRxFso",
+    "publishedAt": "2026-12-16T14:00:25+00:00",
+    "date": "2026-12-16"
+  },
+  {
+    "id": "source-12-a7d86713cb2a6b8c",
+    "sourceId": 12,
+    "category": "video",
+    "title": "被AI遛了一整年，我就悟出六个字：钱给够，让它做！｜年终坦白局",
+    "url": "https://www.youtube.com/watch?v=OLCHCtclH6s",
+    "publishedAt": "2026-12-16T11:00:05+00:00",
+    "date": "2026-12-16"
+  },
+  {
+    "id": "source-7-be6c42baca61ad7d",
+    "sourceId": 7,
+    "category": "post",
+    "title": "Alex used to build with his hands. Now, after suffering a spinal cord …",
+    "url": "https://x.com/elonmusk/status/2133146055458128158",
+    "publishedAt": "2026-12-16T10:23:46+00:00",
+    "date": "2026-12-16"
+  },
+  {
+    "id": "source-7-f961e46675e0bd88",
+    "sourceId": 7,
+    "category": "post",
+    "title": "Joe Rogan reveals why Elon Musk was willing to overpay for Twitter, ex…",
+    "url": "https://x.com/elonmusk/status/2133141067470102670",
+    "publishedAt": "2026-12-16T10:03:56+00:00",
+    "date": "2026-12-16"
+  },
+  {
+    "id": "source-7-9407f4924be9752c",
+    "sourceId": 7,
+    "category": "post",
+    "title": "🤦‍♂️",
+    "url": "https://x.com/elonmusk/status/2133140803442843692",
+    "publishedAt": "2026-12-16T10:02:54+00:00",
+    "date": "2026-12-16"
+  },
+  {
+    "id": "source-7-c85d2168c7a5bd3c",
+    "sourceId": 7,
+    "category": "post",
+    "title": "An injustice",
+    "url": "https://x.com/elonmusk/status/2133139671651864708",
+    "publishedAt": "2026-12-16T09:58:24+00:00",
+    "date": "2026-12-16"
+  },
+  {
+    "id": "source-7-ffa61dd076fa0cca",
+    "sourceId": 7,
+    "category": "post",
+    "title": "China understands a fundamental truth about civilization which the US …",
+    "url": "https://x.com/elonmusk/status/2133139452587540642",
+    "publishedAt": "2026-12-16T09:57:31+00:00",
+    "date": "2026-12-16"
+  },
+  {
+    "id": "source-7-40fdfe30848da33d",
+    "sourceId": 7,
+    "category": "post",
+    "title": "An insightul must read.",
+    "url": "https://x.com/elonmusk/status/2133139293615047167",
+    "publishedAt": "2026-12-16T09:56:54+00:00",
+    "date": "2026-12-16"
+  },
+  {
+    "id": "source-7-26daf7b2f68ec1da",
+    "sourceId": 7,
+    "category": "post",
+    "title": "The CEO of Feeding America's salary this year was $1,214,028 — a 10% i…",
+    "url": "https://x.com/elonmusk/status/2133138661898441114",
+    "publishedAt": "2026-12-16T09:54:23+00:00",
+    "date": "2026-12-16"
+  },
+  {
+    "id": "source-7-d8bb9b8b3f0a2101",
+    "sourceId": 7,
+    "category": "post",
+    "title": "Make sure you get your kid’s @SpaceX shares for Christmas! You must cl…",
+    "url": "https://x.com/elonmusk/status/2133138587227136466",
+    "publishedAt": "2026-12-16T09:54:05+00:00",
+    "date": "2026-12-16"
+  },
+  {
+    "id": "source-44-121eaef1d90365fa",
+    "sourceId": 44,
+    "category": "post",
+    "title": "模型够聪明了，Agent 为什么还在答错数？",
+    "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649812203&idx=1&sn=2fbb49798d509f56c8b169787ce5d02d",
+    "publishedAt": "2026-12-16T09:47:00+00:00",
+    "date": "2026-12-16"
+  },
+  {
+    "id": "source-7-2e79a6d53bd9e210",
+    "sourceId": 7,
+    "category": "post",
+    "title": "A Tesla Cybertruck helped save a father and his daughter’s lives after…",
+    "url": "https://x.com/elonmusk/status/2133133151514042578",
+    "publishedAt": "2026-12-16T09:32:29+00:00",
+    "date": "2026-12-16"
+  },
+  {
+    "id": "source-7-713bbac1d3143a3b",
+    "sourceId": 7,
+    "category": "post",
+    "title": "Yeah",
+    "url": "https://x.com/elonmusk/status/2133131124851524000",
+    "publishedAt": "2026-12-16T09:24:26+00:00",
+    "date": "2026-12-16"
+  },
+  {
+    "id": "source-7-9de9debaa076c302",
+    "sourceId": 7,
+    "category": "post",
+    "title": "I'm living proof. Using my @neuralink implant, I asked Grok Bot for an…",
+    "url": "https://x.com/elonmusk/status/2133128893729317371",
+    "publishedAt": "2026-12-16T09:15:34+00:00",
+    "date": "2026-12-16"
+  },
+  {
+    "id": "source-7-7594b579147b94cc",
+    "sourceId": 7,
+    "category": "post",
+    "title": "A Bolivian businessman had an attempt made on his life His Tesla Cyber…",
+    "url": "https://x.com/elonmusk/status/2133128595094876415",
+    "publishedAt": "2026-12-16T09:14:23+00:00",
+    "date": "2026-12-16"
+  },
+  {
+    "id": "source-7-4ee0439372942909",
+    "sourceId": 7,
+    "category": "post",
+    "title": "Here is what I imagine a takeoff that's bad for humanity would actuall…",
+    "url": "https://x.com/elonmusk/status/2133128268727660623",
+    "publishedAt": "2026-12-16T09:13:05+00:00",
+    "date": "2026-12-16"
+  },
+  {
+    "id": "source-7-265119cf8fcffadb",
+    "sourceId": 7,
+    "category": "post",
+    "title": "Warren Buffett. Investor legend. A right of center, free market suppor…",
+    "url": "https://x.com/elonmusk/status/2133123970438496331",
+    "publishedAt": "2026-12-16T08:56:00+00:00",
+    "date": "2026-12-16"
+  },
+  {
+    "id": "source-7-bfec12bd081ec4d1",
+    "sourceId": 7,
+    "category": "post",
+    "title": "The chart is an approximation, not an official will document. Buffett'…",
+    "url": "https://x.com/elonmusk/status/2133123390907224253",
+    "publishedAt": "2026-12-16T08:53:42+00:00",
+    "date": "2026-12-16"
+  },
+  {
+    "id": "source-45-d47d0dca852bde7f",
+    "sourceId": 45,
+    "category": "post",
+    "title": "工作交给 Agent，如何保护敏感数据？",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247525692&idx=1&sn=7b0a1cfbf9cba8392358d9324cdb46f8",
+    "publishedAt": "2026-12-16T03:00:00+00:00",
+    "date": "2026-12-16"
+  },
+  {
+    "id": "source-32-a6a643e7e8e95b0c",
+    "sourceId": 32,
+    "category": "post",
+    "title": "如何用 Agent Swarm 在 20 天内迭代 70 个模型版本",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzOTU0NTQ0MA==&mid=2247562999&idx=1&sn=56368ee67a25bf85326ec58e4ec0efbd",
+    "publishedAt": "2026-12-16T01:47:00+00:00",
+    "date": "2026-12-16"
+  },
+  {
+    "id": "source-2-80e6e10718a1081f",
+    "sourceId": 2,
+    "category": "post",
+    "title": "@saltyAom on a more serious note, i very much agree this is what techn…",
+    "url": "https://x.com/sama/status/2133009933968740546",
+    "publishedAt": "2026-12-16T01:22:52+00:00",
+    "date": "2026-12-16"
+  },
+  {
     "id": "source-7-79185f9791a38848",
     "sourceId": 7,
     "category": "post",
@@ -51,6 +357,15 @@
     "title": "Important to give kids a stake in the future",
     "url": "https://x.com/elonmusk/status/2132974736019964273",
     "publishedAt": "2026-12-15T23:03:00+00:00",
+    "date": "2026-12-16"
+  },
+  {
+    "id": "source-3-17af1839fb95ae75",
+    "sourceId": 3,
+    "category": "post",
+    "title": "dynamic weird machine programming: a new technique where a model custo…",
+    "url": "https://x.com/gdb/status/2132974166089359449",
+    "publishedAt": "2026-12-15T23:00:44+00:00",
     "date": "2026-12-16"
   },
   {
@@ -344,6 +659,15 @@
     "date": "2026-12-15"
   },
   {
+    "id": "source-2-5a7963d1f45380b5",
+    "sourceId": 2,
+    "category": "post",
+    "title": "Come for the math updates, stay for Dan's adjective choices",
+    "url": "https://x.com/sama/status/2132863679729144211",
+    "publishedAt": "2026-12-15T15:41:42+00:00",
+    "date": "2026-12-15"
+  },
+  {
     "id": "source-7-3a1c9754cbbc7b72",
     "sourceId": 7,
     "category": "post",
@@ -395,6 +719,15 @@
     "title": "Warning: This Pull Request Contains Graphic Content — Stephen Chin & Cassandra Chin",
     "url": "https://www.youtube.com/watch?v=8DEN90VhnRo",
     "publishedAt": "2026-12-15T14:00:21+00:00",
+    "date": "2026-12-15"
+  },
+  {
+    "id": "source-38-02201ad35e26b254",
+    "sourceId": 38,
+    "category": "post",
+    "title": "OpenAI最强模型，刚刚攻破加强版费马大定理",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652749099&idx=1&sn=f59891aca95f7a4b1b1d69e7c20386f8",
+    "publishedAt": "2026-12-15T12:47:00+00:00",
     "date": "2026-12-15"
   },
   {
@@ -891,6 +1224,15 @@
     "url": "https://x.com/sama/status/2132515465570419164",
     "publishedAt": "2026-12-14T16:38:01+00:00",
     "date": "2026-12-15"
+  },
+  {
+    "id": "source-21-ed1c35150a3a580a",
+    "sourceId": 21,
+    "category": "product",
+    "title": "OpenAI API 更新日志 · 12.15",
+    "url": "https://developers.openai.com/api/docs/changelog",
+    "date": "2026-12-15",
+    "detail": "官方更新日志收录了这个日期的 1 项变更，打开原文可查看完整条目。"
   },
   {
     "id": "source-7-a8f184d4d14423bb",
@@ -1460,6 +1802,15 @@
     "url": "https://x.com/elonmusk/status/2132151158802403591",
     "publishedAt": "2026-12-13T16:30:24+00:00",
     "date": "2026-12-14"
+  },
+  {
+    "id": "source-21-490ac63d84eae16b",
+    "sourceId": 21,
+    "category": "product",
+    "title": "OpenAI API 更新日志 · 12.14",
+    "url": "https://developers.openai.com/api/docs/changelog",
+    "date": "2026-12-14",
+    "detail": "官方更新日志收录了这个日期的 1 项变更，打开原文可查看完整条目。"
   },
   {
     "id": "source-7-750528cd9f9af526",
@@ -7445,7 +7796,7 @@
     "id": "source-11-4abcc92762f5a5e9",
     "sourceId": 11,
     "category": "video",
-    "title": "魏哲家為什麼還不翻臉？台積電38年最可怕的對手回來了 #名人商業解密",
+    "title": "魏哲家為什麼還不翻臉？台積電38年最可怕的對手回來了  #名人商業解密",
     "url": "https://www.youtube.com/watch?v=ks6vf2-Yd5Y",
     "publishedAt": "2026-05-08T13:20:35+00:00",
     "date": "2026-05-08"
