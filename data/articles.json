@@ -1,5 +1,86 @@
 [
   {
+    "id": "source-7-6ed3ae2db2df319c",
+    "sourceId": 7,
+    "category": "post",
+    "title": "BREAKING: Grok Bot is now the #1 search result for “bot” on the US App…",
+    "url": "https://x.com/elonmusk/status/2133488543544873095",
+    "publishedAt": "2026-12-17T09:04:41+00:00",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "source-7-abf658205e1ca0f8",
+    "sourceId": 7,
+    "category": "post",
+    "title": "Super Heavy Booster 24 is vertical and undergoing pre-test processing …",
+    "url": "https://x.com/elonmusk/status/2133488404042334493",
+    "publishedAt": "2026-12-17T09:04:08+00:00",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "source-7-d4d617762f46b81e",
+    "sourceId": 7,
+    "category": "post",
+    "title": "Elon Musk has been the single biggest force on Earth in accelerating t…",
+    "url": "https://x.com/elonmusk/status/2133468893557756128",
+    "publishedAt": "2026-12-17T07:46:36+00:00",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "source-7-6af2ae082397f267",
+    "sourceId": 7,
+    "category": "post",
+    "title": "https://pbs.twimg.com/media/HZuZHV5aAAEwfro.jpg",
+    "url": "https://x.com/elonmusk/status/2133467204968669661",
+    "publishedAt": "2026-12-17T07:39:54+00:00",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "source-7-9b20a5c01e006627",
+    "sourceId": 7,
+    "category": "post",
+    "title": "Every parent who claims their kid’s 530A stock accounts (https://trump…",
+    "url": "https://x.com/elonmusk/status/2133467137859879239",
+    "publishedAt": "2026-12-17T07:39:38+00:00",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "source-7-9c4e7e8007be6174",
+    "sourceId": 7,
+    "category": "post",
+    "title": "What @elonmusk has done for Texas by the numbers: - Invested over $11.…",
+    "url": "https://x.com/elonmusk/status/2133421574514671776",
+    "publishedAt": "2026-12-17T04:38:35+00:00",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "source-7-48c9a6391afee306",
+    "sourceId": 7,
+    "category": "post",
+    "title": "💯",
+    "url": "https://x.com/elonmusk/status/2133421375905992822",
+    "publishedAt": "2026-12-17T04:37:47+00:00",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "source-7-45ecc9632bec892e",
+    "sourceId": 7,
+    "category": "post",
+    "title": "Looks like @USTreasury will most likely distribute the shares on Tuesd…",
+    "url": "https://x.com/elonmusk/status/2133420759271997677",
+    "publishedAt": "2026-12-17T04:35:20+00:00",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "source-7-d2b76980dd3cedda",
+    "sourceId": 7,
+    "category": "post",
+    "title": "ALS took Brad's voice, but with Neuralink, he's gotten it back. I was …",
+    "url": "https://x.com/elonmusk/status/2133419931211632882",
+    "publishedAt": "2026-12-17T04:32:03+00:00",
+    "date": "2026-12-17"
+  },
+  {
     "id": "source-7-9d2d6de4c309a57b",
     "sourceId": 7,
     "category": "post",
@@ -27,6 +108,24 @@
     "date": "2026-12-17"
   },
   {
+    "id": "source-30-0b01a16656b1cae6",
+    "sourceId": 30,
+    "category": "post",
+    "title": "美团 LongCat 与复旦大学联合发布WBench-Long：测出世界模型的“一小时”边界",
+    "url": "https://mp.weixin.qq.com/s?__biz=MjM5NjQ5MTI5OA==&mid=2651783860&idx=1&sn=015c16330bc1a19fafa36e8174b0a46c",
+    "publishedAt": "2026-12-17T02:24:00+00:00",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "source-32-53b8b3c6944408aa",
+    "sourceId": 32,
+    "category": "post",
+    "title": "Serverless Harness：日 2000 万任务的 Qoder 云端托管智能体架构跃迁",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzOTU0NTQ0MA==&mid=2247563022&idx=1&sn=8b47552a659ef0ac38a169b1b8282264",
+    "publishedAt": "2026-12-17T02:05:00+00:00",
+    "date": "2026-12-17"
+  },
+  {
     "id": "source-7-1ea9fe4418f97d09",
     "sourceId": 7,
     "category": "post",
@@ -51,6 +150,15 @@
     "title": "From $920 to $93 on his monthly electricity bill – thanks to solar & P…",
     "url": "https://x.com/elonmusk/status/2133361840352825719",
     "publishedAt": "2026-12-17T00:41:13+00:00",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "source-2-f097af70eda331fd",
+    "sourceId": 2,
+    "category": "post",
+    "title": "@scaling01 i am in a holiday mood what would you like",
+    "url": "https://x.com/sama/status/2133344816138510499",
+    "publishedAt": "2026-12-16T23:33:34+00:00",
     "date": "2026-12-17"
   },
   {
@@ -88,6 +196,17 @@
     "url": "https://x.com/gdb/status/2133327061813186900",
     "publishedAt": "2026-12-16T22:23:01+00:00",
     "date": "2026-12-17"
+  },
+  {
+    "id": "source-8-788d189ed128d6cf",
+    "sourceId": 8,
+    "category": "post",
+    "title": "Alexandr Wang 的 X 动态 · 06:15",
+    "url": "https://x.com/alexandr_wang/status/2133325072886898842",
+    "publishedAt": "2026-12-16T22:15:07.296000+00:00",
+    "date": "2026-12-17",
+    "detail": "Latent Space 公开报道引用了这条动态。时间按原帖编号换算，点击原文可查看完整内容。",
+    "referenceUrl": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/"
   },
   {
     "id": "source-15-efb2eb6da476122f",
@@ -303,6 +422,33 @@
     "title": "Build Your First Kiro Crew App — Arundeep Nagaraj & Dan Kiuna, AWS",
     "url": "https://www.youtube.com/watch?v=5jxA7FRxFso",
     "publishedAt": "2026-12-16T14:00:25+00:00",
+    "date": "2026-12-16"
+  },
+  {
+    "id": "source-38-474022237f94acbb",
+    "sourceId": 38,
+    "category": "post",
+    "title": "Agent大战，豆包工作跑到了前面！日活破千万，ARR超65亿元",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652749289&idx=1&sn=484c33f5cb582683a5056a140c6531c4",
+    "publishedAt": "2026-12-16T11:36:00+00:00",
+    "date": "2026-12-16"
+  },
+  {
+    "id": "source-38-45d7c1167003a23b",
+    "sourceId": 38,
+    "category": "post",
+    "title": "ICML'26 | 拒答不等于安全！加固推理与终答，有害分降低89.6%",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652749289&idx=3&sn=a5001d59e8d006d5a9200791ea6be96e",
+    "publishedAt": "2026-12-16T11:36:00+00:00",
+    "date": "2026-12-16"
+  },
+  {
+    "id": "source-38-2ff75024627833d2",
+    "sourceId": 38,
+    "category": "post",
+    "title": "今天，全网都被GPT-6.3震了：碎纸、打码、屏幕密码全还原",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652749289&idx=2&sn=fa70f1ff3bcd70952665dce1875a0904",
+    "publishedAt": "2026-12-16T11:36:00+00:00",
     "date": "2026-12-16"
   },
   {
