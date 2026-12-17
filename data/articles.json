@@ -1,5 +1,86 @@
 [
   {
+    "id": "source-15-db42a7c55d879551",
+    "sourceId": 15,
+    "category": "video",
+    "title": "Build a Personal Agent with Exa Search — Jakub Hojsan, Exa",
+    "url": "https://www.youtube.com/watch?v=ENfIOhcxbWg",
+    "publishedAt": "2026-12-17T14:00:23+00:00",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "source-7-fe843620a08ad38c",
+    "sourceId": 7,
+    "category": "post",
+    "title": "Their argument, echoed by Byline Times, is that if we hush up rape-gan…",
+    "url": "https://x.com/elonmusk/status/2133514325751189811",
+    "publishedAt": "2026-12-17T10:47:08+00:00",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "source-7-342bb49574323535",
+    "sourceId": 7,
+    "category": "post",
+    "title": "One of the red pills of personal injury law is how significant the rep…",
+    "url": "https://x.com/elonmusk/status/2133513983227568544",
+    "publishedAt": "2026-12-17T10:45:47+00:00",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "source-7-03179ad66618e960",
+    "sourceId": 7,
+    "category": "post",
+    "title": "The number of use cases I have for Grok bot is insane. I can do things…",
+    "url": "https://x.com/elonmusk/status/2133512167748169875",
+    "publishedAt": "2026-12-17T10:38:34+00:00",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "source-7-0e117385bbf2b076",
+    "sourceId": 7,
+    "category": "post",
+    "title": "All the smartest people I know have LLM psychosis now",
+    "url": "https://x.com/elonmusk/status/2133512080045343025",
+    "publishedAt": "2026-12-17T10:38:13+00:00",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "source-7-43335f9791f7174e",
+    "sourceId": 7,
+    "category": "post",
+    "title": "Batteries make electricity cheaper. https://pbs.twimg.com/media/HZusjp…",
+    "url": "https://x.com/elonmusk/status/2133509053880086831",
+    "publishedAt": "2026-12-17T10:26:11+00:00",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "source-45-7b28ae6e91786ddc",
+    "sourceId": 45,
+    "category": "post",
+    "title": "OpenViking 团队协作：让团队里的每个 Agent 共享同一份上下文",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247525800&idx=2&sn=536c0ddc6d3a9daad2b15b60016f00f4",
+    "publishedAt": "2026-12-17T10:00:00+00:00",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "source-45-740fd1009163104e",
+    "sourceId": 45,
+    "category": "post",
+    "title": "Seed for Seed 背后的 Agent 底座：字节跳动机器学习平台的 Agentic 重构实践",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247525800&idx=1&sn=9731a7d405366681edb38dddaeee59ac",
+    "publishedAt": "2026-12-17T10:00:00+00:00",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "source-44-6554e942f4081f9e",
+    "sourceId": 44,
+    "category": "post",
+    "title": "对于 personal agent 的一些思考...          我是Shirley，一名来自WorkBuddy的产品经理，我从上海搬到深圳的第一天，我的 AI 个人助理...",
+    "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649812204&idx=1&sn=86d8e752facfda3a55c63a2832dfe78a",
+    "publishedAt": "2026-12-17T09:37:00+00:00",
+    "date": "2026-12-17"
+  },
+  {
     "id": "source-7-6ed3ae2db2df319c",
     "sourceId": 7,
     "category": "post",
@@ -656,6 +737,15 @@
     "title": "The chart is an approximation, not an official will document. Buffett'…",
     "url": "https://x.com/elonmusk/status/2133123390907224253",
     "publishedAt": "2026-12-16T08:53:42+00:00",
+    "date": "2026-12-16"
+  },
+  {
+    "id": "source-37-e68ad9a449d4addc",
+    "sourceId": 37,
+    "category": "post",
+    "title": "我的本地个人助理实践：Super-Agent 从理论到落地",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzAxNDEwNjk5OQ==&mid=2650547496&idx=1&sn=47f2f41ebbc8c3d4630e9c8449c2d5f4",
+    "publishedAt": "2026-12-16T06:41:00+00:00",
     "date": "2026-12-16"
   },
   {
