@@ -1,5 +1,59 @@
 [
   {
+    "id": "source-12-155a8612fa116fcc",
+    "sourceId": 12,
+    "category": "video",
+    "title": "沒帶過團隊，就管不好AI？",
+    "url": "https://www.youtube.com/watch?v=r5tSHNGhgNM",
+    "publishedAt": "2026-12-18T09:26:15+00:00",
+    "date": "2026-12-18"
+  },
+  {
+    "id": "source-7-2ee01f38656c569f",
+    "sourceId": 7,
+    "category": "post",
+    "title": "🚨 “Hey Grok, take me to work.” 40-minute commute. Zero inputs. Arrived…",
+    "url": "https://x.com/elonmusk/status/2133817815333519731",
+    "publishedAt": "2026-12-18T06:53:06+00:00",
+    "date": "2026-12-18"
+  },
+  {
+    "id": "source-7-9761f159fdeca1ef",
+    "sourceId": 7,
+    "category": "post",
+    "title": "Prompt: “Let it snow”",
+    "url": "https://x.com/elonmusk/status/2133807898425700759",
+    "publishedAt": "2026-12-18T06:13:41+00:00",
+    "date": "2026-12-18"
+  },
+  {
+    "id": "source-7-b9d1615521524d3a",
+    "sourceId": 7,
+    "category": "post",
+    "title": "Cybercab is something special",
+    "url": "https://x.com/elonmusk/status/2133805106453770650",
+    "publishedAt": "2026-12-18T06:02:36+00:00",
+    "date": "2026-12-18"
+  },
+  {
+    "id": "source-7-4cf332f47543e4e5",
+    "sourceId": 7,
+    "category": "post",
+    "title": "Winter wonderland mode in the Christmas release https://video.twimg.co…",
+    "url": "https://x.com/elonmusk/status/2133804453341868472",
+    "publishedAt": "2026-12-18T06:00:00+00:00",
+    "date": "2026-12-18"
+  },
+  {
+    "id": "source-7-cd1f897967b6a243",
+    "sourceId": 7,
+    "category": "post",
+    "title": "This tells us all we need to know about the shameful bias at the BBC H…",
+    "url": "https://x.com/elonmusk/status/2133804051833729190",
+    "publishedAt": "2026-12-18T05:58:24+00:00",
+    "date": "2026-12-18"
+  },
+  {
     "id": "source-7-568fe940566ca32d",
     "sourceId": 7,
     "category": "post",
@@ -60,6 +114,33 @@
     "title": "At the G20",
     "url": "https://x.com/elonmusk/status/2133783773720330638",
     "publishedAt": "2026-12-18T04:37:50+00:00",
+    "date": "2026-12-18"
+  },
+  {
+    "id": "source-38-eb6c0099fdac320d",
+    "sourceId": 38,
+    "category": "post",
+    "title": "两年了，AI打宝可梦，终拿天梯第一！初代Claude没出新手村",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652749737&idx=3&sn=a235da295ac438742dd0f86a3e5d28a7",
+    "publishedAt": "2026-12-18T03:57:00+00:00",
+    "date": "2026-12-18"
+  },
+  {
+    "id": "source-38-d9d63983c2520b35",
+    "sourceId": 38,
+    "category": "post",
+    "title": "2027，超级智能之年：新智元ALL in ASI英雄帖",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652749737&idx=2&sn=2349a0a51543299197008d372d01c29b",
+    "publishedAt": "2026-12-18T03:57:00+00:00",
+    "date": "2026-12-18"
+  },
+  {
+    "id": "source-38-ccd5e99339d2e500",
+    "sourceId": 38,
+    "category": "post",
+    "title": "英伟达的卡，卡不住中国智驾了？华为云悄悄憋出一个大招！",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652749737&idx=1&sn=7aa64ef9c9268d0fb70521427bac222a",
+    "publishedAt": "2026-12-18T03:57:00+00:00",
     "date": "2026-12-18"
   },
   {
@@ -334,6 +415,33 @@
     "title": "Build a Personal Agent with Exa Search — Jakub Hojsan, Exa",
     "url": "https://www.youtube.com/watch?v=ENfIOhcxbWg",
     "publishedAt": "2026-12-17T14:00:23+00:00",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "source-38-e4d8caacc9cf1165",
+    "sourceId": 38,
+    "category": "post",
+    "title": "准确率仅56%！视频理解基准VIKON用「知识冲突」考倒13款大模型",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652749560&idx=3&sn=e49373c1a85ec493e6f268b3272911da",
+    "publishedAt": "2026-12-17T11:30:00+00:00",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "source-38-661ee89eb2a0e3df",
+    "sourceId": 38,
+    "category": "post",
+    "title": "美国CS专业爆冷，在读生暴跌近20%！年轻人转头学修空调",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652749560&idx=2&sn=a6825f3131760cb4085a9c9963e8f4de",
+    "publishedAt": "2026-12-17T11:30:00+00:00",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "source-38-407602c324a39c26",
+    "sourceId": 38,
+    "category": "post",
+    "title": "豆包工作日活冲破1200万！进厂一年省下3000万电费，双11追单抢爆款",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652749560&idx=1&sn=0ffec8a9752afd82195c0f2fe5798c10",
+    "publishedAt": "2026-12-17T11:30:00+00:00",
     "date": "2026-12-17"
   },
   {
