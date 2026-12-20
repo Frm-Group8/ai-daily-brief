@@ -1,9 +1,126 @@
 [
   {
+    "id": "source-7-26920d19022b6ade",
+    "sourceId": 7,
+    "category": "post",
+    "title": "Treat Grok @Bot like a smart person",
+    "url": "https://x.com/elonmusk/status/2134527014333821401",
+    "publishedAt": "2026-12-20T05:51:12+00:00",
+    "date": "2026-12-20"
+  },
+  {
+    "id": "source-7-93e48347d80fa14e",
+    "sourceId": 7,
+    "category": "post",
+    "title": "Grok",
+    "url": "https://x.com/elonmusk/status/2134523494780051622",
+    "publishedAt": "2026-12-20T05:37:13+00:00",
+    "date": "2026-12-20"
+  },
+  {
+    "id": "source-7-e0adb4a786e5f88c",
+    "sourceId": 7,
+    "category": "post",
+    "title": "Grok Bot phone calls has changed my life https://video.twimg.com/ampli…",
+    "url": "https://x.com/elonmusk/status/2134516665199002090",
+    "publishedAt": "2026-12-20T05:10:05+00:00",
+    "date": "2026-12-20"
+  },
+  {
+    "id": "source-7-bddd2e59bc0f99e1",
+    "sourceId": 7,
+    "category": "post",
+    "title": "David Friedberg says tax-exempt status should be revoked for every org…",
+    "url": "https://x.com/elonmusk/status/2134491332169077115",
+    "publishedAt": "2026-12-20T03:29:25+00:00",
+    "date": "2026-12-20"
+  },
+  {
+    "id": "source-7-96434907ea34b9f8",
+    "sourceId": 7,
+    "category": "post",
+    "title": "Grok Bot has made my life so much easier that I'm literally using it t…",
+    "url": "https://x.com/elonmusk/status/2134479767680188448",
+    "publishedAt": "2026-12-20T02:43:27+00:00",
+    "date": "2026-12-20"
+  },
+  {
+    "id": "source-7-f7263e7a7ffa5164",
+    "sourceId": 7,
+    "category": "post",
+    "title": "All Teslas made in the last ~5 years can do this",
+    "url": "https://x.com/elonmusk/status/2134477091307446503",
+    "publishedAt": "2026-12-20T02:32:49+00:00",
+    "date": "2026-12-20"
+  },
+  {
+    "id": "source-7-e0ff065defe0bdb6",
+    "sourceId": 7,
+    "category": "post",
+    "title": "I know the one thing every Grok Bot user wants right now is MORE USAGE…",
+    "url": "https://x.com/elonmusk/status/2134476472978964567",
+    "publishedAt": "2026-12-20T02:30:22+00:00",
+    "date": "2026-12-20"
+  },
+  {
+    "id": "source-7-06a9eb52a1768fbe",
+    "sourceId": 7,
+    "category": "post",
+    "title": "On Earth's history scale, humans are special. The y-axis shows the den…",
+    "url": "https://x.com/elonmusk/status/2134476293706281243",
+    "publishedAt": "2026-12-20T02:29:39+00:00",
+    "date": "2026-12-20"
+  },
+  {
+    "id": "source-7-3e5fb9c15ceb55b2",
+    "sourceId": 7,
+    "category": "post",
+    "title": "SpaceX Cape team has conducted the first propellant loading operation …",
+    "url": "https://x.com/elonmusk/status/2134475018369454530",
+    "publishedAt": "2026-12-20T02:24:35+00:00",
+    "date": "2026-12-20"
+  },
+  {
+    "id": "source-7-73fdcb53a952314f",
+    "sourceId": 7,
+    "category": "post",
+    "title": "@elonmusk @SawyerMerritt I upgraded to Grok Bit ultra and have no regr…",
+    "url": "https://x.com/elonmusk/status/2134474799271305642",
+    "publishedAt": "2026-12-20T02:23:43+00:00",
+    "date": "2026-12-20"
+  },
+  {
+    "id": "source-7-f53a55b05a07c597",
+    "sourceId": 7,
+    "category": "post",
+    "title": "EVs that gained the most value in 2026: • Tesla Model X: +20% • Tesla …",
+    "url": "https://x.com/elonmusk/status/2134474657839653301",
+    "publishedAt": "2026-12-20T02:23:09+00:00",
+    "date": "2026-12-20"
+  },
+  {
+    "id": "source-7-2dbba0cb53d07767",
+    "sourceId": 7,
+    "category": "post",
+    "title": "Grok Bot is ridiculously useful.",
+    "url": "https://x.com/elonmusk/status/2134473734736220368",
+    "publishedAt": "2026-12-20T02:19:29+00:00",
+    "date": "2026-12-20"
+  },
+  {
+    "id": "source-2-8135f6e9fc97a6e0",
+    "sourceId": 2,
+    "category": "post",
+    "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves o…",
+    "url": "https://x.com/sama/status/2134459705598894566",
+    "publishedAt": "2026-12-20T01:23:44+00:00",
+    "date": "2026-12-20"
+  },
+  {
     "id": "source-12-2e8bfe2834ff25f1",
     "sourceId": 12,
     "category": "video",
-    "title": "GPT-6.3 Astra上限太高！可天天干活，我为什么更看好国产开源模型？",
+    "title": "GPT-6.3 越强，我越看好中国AI卖“苦力”！",
     "url": "https://www.youtube.com/watch?v=0DHkbd9T-ng",
     "publishedAt": "2026-12-20T01:00:25+00:00",
     "date": "2026-12-20"
@@ -2175,7 +2292,7 @@
     "id": "source-15-4c5694cb818d60ee",
     "sourceId": 15,
     "category": "video",
-    "title": "Build Your First Kiro Crew App — Arundeep Nagaraj & Dan Kiuna, AWS",
+    "title": "Build Your First Kiro Crew App — Arundeep Nagaraj &amp; Dan Kiuna, AWS",
     "url": "https://www.youtube.com/watch?v=5jxA7FRxFso",
     "publishedAt": "2026-12-16T14:00:25+00:00",
     "date": "2026-12-16"
@@ -2870,7 +2987,7 @@
     "id": "source-15-0c84beaaf9696e9f",
     "sourceId": 15,
     "category": "video",
-    "title": "Warning: This Pull Request Contains Graphic Content — Stephen Chin & Cassandra Chin",
+    "title": "Warning: This Pull Request Contains Graphic Content — Stephen Chin &amp; Cassandra Chin",
     "url": "https://www.youtube.com/watch?v=8DEN90VhnRo",
     "publishedAt": "2026-12-15T14:00:21+00:00",
     "date": "2026-12-15"
@@ -3410,7 +3527,7 @@
     "id": "source-15-c357b94e1498afbf",
     "sourceId": 15,
     "category": "video",
-    "title": "Do it All with Devin — Charlie Meyer & Giovanni D'Antonio, Cognition",
+    "title": "Do it All with Devin — Charlie Meyer &amp; Giovanni D'Antonio, Cognition",
     "url": "https://www.youtube.com/watch?v=G5HSZdJKzCQ",
     "publishedAt": "2026-12-14T14:00:26+00:00",
     "date": "2026-12-14"
@@ -3887,7 +4004,7 @@
     "id": "source-15-c9fdf1cca16950ef",
     "sourceId": 15,
     "category": "video",
-    "title": "Agentic Code Review with Omnigent — Elise Gonzales & Bradford Chang, Databricks",
+    "title": "Agentic Code Review with Omnigent — Elise Gonzales &amp; Bradford Chang, Databricks",
     "url": "https://www.youtube.com/watch?v=TqWEJhxcWzk",
     "publishedAt": "2026-12-13T20:00:15+00:00",
     "date": "2026-12-14"
@@ -9906,7 +10023,7 @@
     "id": "source-14-822e62f0a7ba5863",
     "sourceId": 14,
     "category": "video",
-    "title": "从\"健身芭比\"到\"女企业家\"，帕梅拉有多会\"赚\"？",
+    "title": "从&quot;健身芭比&quot;到&quot;女企业家&quot;，帕梅拉有多会&quot;赚&quot;？",
     "url": "https://www.youtube.com/watch?v=7oF-JqEtWDU",
     "publishedAt": "2026-06-05T09:23:29+00:00",
     "date": "2026-06-05"
@@ -9950,7 +10067,7 @@
     "id": "source-11-4abcc92762f5a5e9",
     "sourceId": 11,
     "category": "video",
-    "title": "魏哲家為什麼還不翻臉？台積電38年最可怕的對手回來了  #名人商業解密",
+    "title": "魏哲家為什麼還不翻臉？台積電38年最可怕的對手回來了 #名人商業解密",
     "url": "https://www.youtube.com/watch?v=ks6vf2-Yd5Y",
     "publishedAt": "2026-05-08T13:20:35+00:00",
     "date": "2026-05-08"
