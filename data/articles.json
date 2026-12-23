@@ -1,5 +1,95 @@
 [
   {
+    "id": "source-7-87345127aad2674f",
+    "sourceId": 7,
+    "category": "post",
+    "title": "Catching Super Heavy",
+    "url": "https://x.com/elonmusk/status/2135777174116589917",
+    "publishedAt": "2026-12-23T16:38:53+00:00",
+    "date": "2026-12-24"
+  },
+  {
+    "id": "source-7-f4e70ecef34c43ef",
+    "sourceId": 7,
+    "category": "post",
+    "title": "SpaceX has just released a statement clarifying its involvement and su…",
+    "url": "https://x.com/elonmusk/status/2135776917307744552",
+    "publishedAt": "2026-12-23T16:37:52+00:00",
+    "date": "2026-12-24"
+  },
+  {
+    "id": "source-7-2ca23a81fc85eaa6",
+    "sourceId": 7,
+    "category": "post",
+    "title": "Yup",
+    "url": "https://x.com/elonmusk/status/2135774321775960291",
+    "publishedAt": "2026-12-23T16:27:33+00:00",
+    "date": "2026-12-24"
+  },
+  {
+    "id": "source-7-7b43d788f40b2d5a",
+    "sourceId": 7,
+    "category": "post",
+    "title": "Truth is the first casualty in war",
+    "url": "https://x.com/elonmusk/status/2135769855626531288",
+    "publishedAt": "2026-12-23T16:09:48+00:00",
+    "date": "2026-12-24"
+  },
+  {
+    "id": "source-7-11935e3ec11cec1d",
+    "sourceId": 7,
+    "category": "post",
+    "title": "True",
+    "url": "https://x.com/elonmusk/status/2135766137745137863",
+    "publishedAt": "2026-12-23T15:55:02+00:00",
+    "date": "2026-12-23"
+  },
+  {
+    "id": "source-7-e94c112e0adcb481",
+    "sourceId": 7,
+    "category": "post",
+    "title": "Elon Musk just pulled off something even harder than catching both sta…",
+    "url": "https://x.com/elonmusk/status/2135758690804437309",
+    "publishedAt": "2026-12-23T15:25:27+00:00",
+    "date": "2026-12-23"
+  },
+  {
+    "id": "source-7-4a94594fd657bb24",
+    "sourceId": 7,
+    "category": "post",
+    "title": "20 of the best shots I captured in Elden Ring. Which 3 are your favori…",
+    "url": "https://x.com/elonmusk/status/2135757666362507547",
+    "publishedAt": "2026-12-23T15:21:22+00:00",
+    "date": "2026-12-23"
+  },
+  {
+    "id": "source-45-692fd9fa19b64e2f",
+    "sourceId": 45,
+    "category": "post",
+    "title": "从在线协作到离线训练：火山引擎 Agent 存储的六个应用场景",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247525890&idx=1&sn=bffd4f4cb47aa2d7a9b2a34563e4a381",
+    "publishedAt": "2026-12-23T10:00:00+00:00",
+    "date": "2026-12-23"
+  },
+  {
+    "id": "source-41-16deec126e348218",
+    "sourceId": 41,
+    "category": "post",
+    "title": "鸿蒙跨端研发的人机协同实践：Agent 接管执行，人做判断",
+    "url": "https://mp.weixin.qq.com/s?__biz=Mzg5MjU0NTI5OQ==&mid=2247608000&idx=1&sn=df9934caaae8b6737193977b1ab141db",
+    "publishedAt": "2026-12-23T10:00:00+00:00",
+    "date": "2026-12-23"
+  },
+  {
+    "id": "source-44-da89094fc0047f41",
+    "sourceId": 44,
+    "category": "post",
+    "title": "一个真人 INTJ，开发了一个 Agent，叫做 openINTJ",
+    "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649812346&idx=1&sn=f0bbb5ad5431a460bac5d2187f047846",
+    "publishedAt": "2026-12-23T09:57:00+00:00",
+    "date": "2026-12-23"
+  },
+  {
     "id": "source-7-548cd98a10787215",
     "sourceId": 7,
     "category": "post",
@@ -105,6 +195,42 @@
     "title": "❤️",
     "url": "https://x.com/elonmusk/status/2135631519498817567",
     "publishedAt": "2026-12-23T07:00:07+00:00",
+    "date": "2026-12-23"
+  },
+  {
+    "id": "source-43-f3cc653b8137d699",
+    "sourceId": 43,
+    "category": "post",
+    "title": "WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247972798&idx=2&sn=336f515b06d8128615f3261eb55c7e54",
+    "publishedAt": "2026-12-23T04:50:00+00:00",
+    "date": "2026-12-23"
+  },
+  {
+    "id": "source-43-8f7eb64e09e41c6c",
+    "sourceId": 43,
+    "category": "post",
+    "title": "英伟达物理仿真引擎底层，塞进了一位中国「冠军」",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247972798&idx=1&sn=4dec861a9bb8bb4789dcdad38e5ebd4d",
+    "publishedAt": "2026-12-23T04:50:00+00:00",
+    "date": "2026-12-23"
+  },
+  {
+    "id": "source-43-85adccf5f8de6d7f",
+    "sourceId": 43,
+    "category": "post",
+    "title": "黄仁勋复出后首次访谈回应一切",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247972798&idx=3&sn=c021c938251e715e5f31b88b313b58a2",
+    "publishedAt": "2026-12-23T04:50:00+00:00",
+    "date": "2026-12-23"
+  },
+  {
+    "id": "source-43-57cc6fd4ac4c463f",
+    "sourceId": 43,
+    "category": "post",
+    "title": "量子位编辑作者招聘",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247972798&idx=4&sn=272eac699b82d1c957d798a74c860240",
+    "publishedAt": "2026-12-23T04:50:00+00:00",
     "date": "2026-12-23"
   },
   {
