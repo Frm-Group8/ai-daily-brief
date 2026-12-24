@@ -1,5 +1,41 @@
 [
   {
+    "id": "source-7-57ea9b6954f33f0a",
+    "sourceId": 7,
+    "category": "post",
+    "title": "Joe Rogan mocks new LA mayor Nithya Raman for appointing an all-woman …",
+    "url": "https://x.com/elonmusk/status/2136118328234274901",
+    "publishedAt": "2026-12-24T15:14:31+00:00",
+    "date": "2026-12-24"
+  },
+  {
+    "id": "source-7-7555aaeefd66b7cd",
+    "sourceId": 7,
+    "category": "post",
+    "title": "Joe Rogan SHOCKED to learn that Hollywood is an anti-White propaganda …",
+    "url": "https://x.com/elonmusk/status/2136114729051697292",
+    "publishedAt": "2026-12-24T15:00:13+00:00",
+    "date": "2026-12-24"
+  },
+  {
+    "id": "source-7-290ca65ace6dfe0f",
+    "sourceId": 7,
+    "category": "post",
+    "title": "I told my friend to try Grok Bot just once, and she was a little hesit…",
+    "url": "https://x.com/elonmusk/status/2136110214374187023",
+    "publishedAt": "2026-12-24T14:42:16+00:00",
+    "date": "2026-12-24"
+  },
+  {
+    "id": "source-44-cae5aa9755dfcb0a",
+    "sourceId": 44,
+    "category": "post",
+    "title": "从0到1手搓一个 Agent Harness",
+    "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649812348&idx=1&sn=777283e18e45bce159d330ea0e69e891",
+    "publishedAt": "2026-12-24T09:31:00+00:00",
+    "date": "2026-12-24"
+  },
+  {
     "id": "source-7-88382df1e1f8bd6f",
     "sourceId": 7,
     "category": "post",
@@ -189,12 +225,84 @@
     "date": "2026-12-24"
   },
   {
+    "id": "source-43-93921f48e43d4930",
+    "sourceId": 43,
+    "category": "post",
+    "title": "AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili，一路从论文追踪干到实验台",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247973089&idx=1&sn=51ca299ba20ce8d12fbf3704293f52fd",
+    "publishedAt": "2026-12-24T04:23:00+00:00",
+    "date": "2026-12-24"
+  },
+  {
+    "id": "source-43-92a52ebfee6124f4",
+    "sourceId": 43,
+    "category": "post",
+    "title": "人像视频也能“先拍再打光”：逐帧调光+图文指令+跨视频迁移，vivo一个框架搞定了｜NeurIPS'26",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247973089&idx=3&sn=6c222f47d0f583e1b201a801ab74240c",
+    "publishedAt": "2026-12-24T04:23:00+00:00",
+    "date": "2026-12-24"
+  },
+  {
+    "id": "source-43-80aff2c36d684778",
+    "sourceId": 43,
+    "category": "post",
+    "title": "量子位编辑作者招聘",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247973089&idx=4&sn=f63ad4881f8d678d6db445b764438030",
+    "publishedAt": "2026-12-24T04:23:00+00:00",
+    "date": "2026-12-24"
+  },
+  {
+    "id": "source-43-102a3a2f6149bd15",
+    "sourceId": 43,
+    "category": "post",
+    "title": "接盘你的年终汇报！WPS养出的这个AI“狠角色”，替打工人扛下所有",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247973089&idx=2&sn=112741b187ed3193b9fc2792a96a33ad",
+    "publishedAt": "2026-12-24T04:23:00+00:00",
+    "date": "2026-12-24"
+  },
+  {
     "id": "source-7-5f8b8411fc5184b7",
     "sourceId": 7,
     "category": "post",
     "title": "Just talked with a Chinese AI team building simulators for Chinese rob…",
     "url": "https://x.com/elonmusk/status/2135952261230796872",
     "publishedAt": "2026-12-24T04:14:37+00:00",
+    "date": "2026-12-24"
+  },
+  {
+    "id": "source-38-c6eac3d89d01e05b",
+    "sourceId": 38,
+    "category": "post",
+    "title": "AAAI'27 | 7B性能反超32B！首次统一，建模4D占用预测与场景推理",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652751527&idx=3&sn=600b26932d0441bd0529cc7cafad77aa",
+    "publishedAt": "2026-12-24T03:37:00+00:00",
+    "date": "2026-12-24"
+  },
+  {
+    "id": "source-38-bea77b0c3e62bb13",
+    "sourceId": 38,
+    "category": "post",
+    "title": "全球Agent大战，中国队打出一张新牌！效率飙升75%，80%拿满分",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652751527&idx=1&sn=44f6282533ed1d21cbbb25c92433cb33",
+    "publishedAt": "2026-12-24T03:37:00+00:00",
+    "date": "2026-12-24"
+  },
+  {
+    "id": "source-38-0c9b4de551cb7551",
+    "sourceId": 38,
+    "category": "post",
+    "title": "Anthropic砸1亿刀悬赏，意外截胡！中国黑马已抢先揭榜",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652751527&idx=2&sn=6fb6979f25c9d8e3da7312224ab477e9",
+    "publishedAt": "2026-12-24T03:37:00+00:00",
+    "date": "2026-12-24"
+  },
+  {
+    "id": "source-45-dae6f740a8bf9ba2",
+    "sourceId": 45,
+    "category": "post",
+    "title": "模型之上：拆解视频 AI 落地的三重技术跃迁",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247525889&idx=1&sn=33156dae47e295accd73fff65476c705",
+    "publishedAt": "2026-12-24T03:30:00+00:00",
     "date": "2026-12-24"
   },
   {
