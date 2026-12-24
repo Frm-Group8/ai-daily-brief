@@ -1,5 +1,14 @@
 [
   {
+    "id": "source-7-a0234bbe381ceaba",
+    "sourceId": 7,
+    "category": "post",
+    "title": "We’re excited to share that the first participant of the LINK Pivotal …",
+    "url": "https://x.com/elonmusk/status/2135873835257995269",
+    "publishedAt": "2026-12-23T23:02:59+00:00",
+    "date": "2026-12-24"
+  },
+  {
     "id": "source-2-05f82d7be4b8a327",
     "sourceId": 2,
     "category": "post",
@@ -4897,7 +4906,7 @@
     "id": "source-15-4c5694cb818d60ee",
     "sourceId": 15,
     "category": "video",
-    "title": "Build Your First Kiro Crew App — Arundeep Nagaraj & Dan Kiuna, AWS",
+    "title": "Build Your First Kiro Crew App — Arundeep Nagaraj &amp; Dan Kiuna, AWS",
     "url": "https://www.youtube.com/watch?v=5jxA7FRxFso",
     "publishedAt": "2026-12-16T14:00:25+00:00",
     "date": "2026-12-16"
@@ -5592,7 +5601,7 @@
     "id": "source-15-0c84beaaf9696e9f",
     "sourceId": 15,
     "category": "video",
-    "title": "Warning: This Pull Request Contains Graphic Content — Stephen Chin & Cassandra Chin",
+    "title": "Warning: This Pull Request Contains Graphic Content — Stephen Chin &amp; Cassandra Chin",
     "url": "https://www.youtube.com/watch?v=8DEN90VhnRo",
     "publishedAt": "2026-12-15T14:00:21+00:00",
     "date": "2026-12-15"
@@ -6132,7 +6141,7 @@
     "id": "source-15-c357b94e1498afbf",
     "sourceId": 15,
     "category": "video",
-    "title": "Do it All with Devin — Charlie Meyer & Giovanni D'Antonio, Cognition",
+    "title": "Do it All with Devin — Charlie Meyer &amp; Giovanni D'Antonio, Cognition",
     "url": "https://www.youtube.com/watch?v=G5HSZdJKzCQ",
     "publishedAt": "2026-12-14T14:00:26+00:00",
     "date": "2026-12-14"
@@ -6609,7 +6618,7 @@
     "id": "source-15-c9fdf1cca16950ef",
     "sourceId": 15,
     "category": "video",
-    "title": "Agentic Code Review with Omnigent — Elise Gonzales & Bradford Chang, Databricks",
+    "title": "Agentic Code Review with Omnigent — Elise Gonzales &amp; Bradford Chang, Databricks",
     "url": "https://www.youtube.com/watch?v=TqWEJhxcWzk",
     "publishedAt": "2026-12-13T20:00:15+00:00",
     "date": "2026-12-14"
@@ -12628,7 +12637,7 @@
     "id": "source-14-822e62f0a7ba5863",
     "sourceId": 14,
     "category": "video",
-    "title": "从\"健身芭比\"到\"女企业家\"，帕梅拉有多会\"赚\"？",
+    "title": "从&quot;健身芭比&quot;到&quot;女企业家&quot;，帕梅拉有多会&quot;赚&quot;？",
     "url": "https://www.youtube.com/watch?v=7oF-JqEtWDU",
     "publishedAt": "2026-06-05T09:23:29+00:00",
     "date": "2026-06-05"
