@@ -1,5 +1,41 @@
 [
   {
+    "id": "source-7-271495b2a47c5468",
+    "sourceId": 7,
+    "category": "post",
+    "title": "⛄️🎁 🎄Merry Christmas!!! 🎄🎁⛄️",
+    "url": "https://x.com/elonmusk/status/2136480770621358562",
+    "publishedAt": "2026-12-25T15:14:44+00:00",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "source-7-2b5657faac5c6f47",
+    "sourceId": 7,
+    "category": "post",
+    "title": "From our Apple family to yours, Merry Christmas!",
+    "url": "https://x.com/elonmusk/status/2136480267996967103",
+    "publishedAt": "2026-12-25T15:12:44+00:00",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "source-12-35ffd61e9e55d1ec",
+    "sourceId": 12,
+    "category": "video",
+    "title": "AI下半場苦力出奇跡",
+    "url": "https://www.youtube.com/watch?v=Fjg3uR2Vv_Q",
+    "publishedAt": "2026-12-25T11:00:22+00:00",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "source-44-a1d1d4f1f9754a3c",
+    "sourceId": 44,
+    "category": "post",
+    "title": "边界比能力更早决定 Agent 的成败",
+    "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649812397&idx=1&sn=110f8dfea0ce19e6cd93f6e36315d688",
+    "publishedAt": "2026-12-25T09:44:00+00:00",
+    "date": "2026-12-25"
+  },
+  {
     "id": "source-3-e1eee97870d1173a",
     "sourceId": 3,
     "category": "post",
@@ -87,6 +123,42 @@
     "title": "Joe Rogan explains how dramatically Elon Musk's technology has improve…",
     "url": "https://x.com/elonmusk/status/2136300537100275820",
     "publishedAt": "2026-12-25T03:18:33+00:00",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "source-43-ee2d04bdd4cb26d4",
+    "sourceId": 43,
+    "category": "post",
+    "title": "量子位编辑作者招聘",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247973285&idx=4&sn=9fa7820a69f25232d0403a7ae7975a03",
+    "publishedAt": "2026-12-25T03:06:00+00:00",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "source-43-3304d1678e55e4b8",
+    "sourceId": 43,
+    "category": "post",
+    "title": "腾讯云AI网关新版本全球发布，云原生服务治理能力延伸至Agent时代",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247973285&idx=2&sn=3fb554a7f829fb834c5d4b34bf5188df",
+    "publishedAt": "2026-12-25T03:06:00+00:00",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "source-43-31c1579df5650a69",
+    "sourceId": 43,
+    "category": "post",
+    "title": "PyTorch陈年Bug被揪出！六所高校狂测850万组输入，开源修复方案",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247973285&idx=3&sn=91498290e5223ceee0130e0f6478dcb2",
+    "publishedAt": "2026-12-25T03:06:00+00:00",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "source-43-2e15aaf61e171963",
+    "sourceId": 43,
+    "category": "post",
+    "title": "语音Coding爽飞！豆包输入法超进化：免跳转、支持中英混打、工位“气声”也能识别",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247973285&idx=1&sn=217b1e5ad015fad2e8c6a7208e1bd2e3",
+    "publishedAt": "2026-12-25T03:06:00+00:00",
     "date": "2026-12-25"
   },
   {
