@@ -1,5 +1,104 @@
 [
   {
+    "id": "source-3-e1eee97870d1173a",
+    "sourceId": 3,
+    "category": "post",
+    "title": "building at the speed of thought",
+    "url": "https://x.com/gdb/status/2136366195767226543",
+    "publishedAt": "2026-12-25T07:39:27+00:00",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "source-7-04a9e52e6fa4e948",
+    "sourceId": 7,
+    "category": "post",
+    "title": "You're right I was very lucky to be doing most of my shows in the late…",
+    "url": "https://x.com/elonmusk/status/2136342931346792528",
+    "publishedAt": "2026-12-25T06:07:00+00:00",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "source-7-b602313f1be3bfcf",
+    "sourceId": 7,
+    "category": "post",
+    "title": "🎄🎄 Merry Christmas from all of us at Tesla 🎄🎄",
+    "url": "https://x.com/elonmusk/status/2136330516307628055",
+    "publishedAt": "2026-12-25T05:17:40+00:00",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "source-7-495649285fd11dab",
+    "sourceId": 7,
+    "category": "post",
+    "title": "Digital super intelligence will exceed almost all (maybe all) humans a…",
+    "url": "https://x.com/elonmusk/status/2136330436267622853",
+    "publishedAt": "2026-12-25T05:17:21+00:00",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "source-7-510e3c53acb3752c",
+    "sourceId": 7,
+    "category": "post",
+    "title": "Santa's checking the App Store twice for @TrumpAccounts. https://pbs.t…",
+    "url": "https://x.com/elonmusk/status/2136329169382392275",
+    "publishedAt": "2026-12-25T05:12:19+00:00",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "source-7-ad5f78ad9567a4c9",
+    "sourceId": 7,
+    "category": "post",
+    "title": "Tap anywhere in Reality View & FSD will follow: park in a specific spo…",
+    "url": "https://x.com/elonmusk/status/2136309688140529898",
+    "publishedAt": "2026-12-25T03:54:55+00:00",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "source-7-f88ca3b7fb02e245",
+    "sourceId": 7,
+    "category": "post",
+    "title": "卧槽，SpaceX没有预算，电话那头直接笑出声！！ Brian Mosdell在卡纳维拉尔角干了20年，2008年加入SpaceX。第一次电…",
+    "url": "https://x.com/elonmusk/status/2136309529549865409",
+    "publishedAt": "2026-12-25T03:54:17+00:00",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "source-12-3f75fad99563f799",
+    "sourceId": 12,
+    "category": "video",
+    "title": "Skydive實測：電腦還在，人去哪了？",
+    "url": "https://www.youtube.com/watch?v=fBjOshOnJ2Q",
+    "publishedAt": "2026-12-25T03:38:18+00:00",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "source-7-81bb1f4e88281b9f",
+    "sourceId": 7,
+    "category": "post",
+    "title": "He went from his parents stick shift with no AC to saying \"take me hom…",
+    "url": "https://x.com/elonmusk/status/2136300656885449176",
+    "publishedAt": "2026-12-25T03:19:01+00:00",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "source-7-e1645a1907f98c99",
+    "sourceId": 7,
+    "category": "post",
+    "title": "Joe Rogan explains how dramatically Elon Musk's technology has improve…",
+    "url": "https://x.com/elonmusk/status/2136300537100275820",
+    "publishedAt": "2026-12-25T03:18:33+00:00",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "source-7-a910bf272e6cd839",
+    "sourceId": 7,
+    "category": "post",
+    "title": "What was your favorite product you used in 2026? Mine was GrokBot",
+    "url": "https://x.com/elonmusk/status/2136295948980719977",
+    "publishedAt": "2026-12-25T03:00:19+00:00",
+    "date": "2026-12-25"
+  },
+  {
     "id": "source-7-c8e1acb27cf89dac",
     "sourceId": 7,
     "category": "post",
@@ -252,6 +351,15 @@
     "date": "2026-12-25"
   },
   {
+    "id": "source-3-44de72ac73c95931",
+    "sourceId": 3,
+    "category": "post",
+    "title": "behind the scenes on a GPT-Ada simulation:",
+    "url": "https://x.com/gdb/status/2136195685477486879",
+    "publishedAt": "2026-12-24T20:21:54+00:00",
+    "date": "2026-12-25"
+  },
+  {
     "id": "source-3-ecce1c1a92cd0903",
     "sourceId": 3,
     "category": "post",
@@ -387,6 +495,15 @@
     "date": "2026-12-25"
   },
   {
+    "id": "source-38-fa1c6ed2941ba831",
+    "sourceId": 38,
+    "category": "post",
+    "title": "换帅仅16天！字节大模型原一号位被曝离职",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652751953&idx=1&sn=24c684bd0a37eaf06ac70ffc8095c230",
+    "publishedAt": "2026-12-24T15:53:00+00:00",
+    "date": "2026-12-24"
+  },
+  {
     "id": "source-7-57ea9b6954f33f0a",
     "sourceId": 7,
     "category": "post",
@@ -411,6 +528,15 @@
     "title": "I told my friend to try Grok Bot just once, and she was a little hesit…",
     "url": "https://x.com/elonmusk/status/2136110214374187023",
     "publishedAt": "2026-12-24T14:42:16+00:00",
+    "date": "2026-12-24"
+  },
+  {
+    "id": "source-38-93e29b9e1aa506d8",
+    "sourceId": 38,
+    "category": "post",
+    "title": "离谱，OpenAI的模型办了个国风游戏版婚礼…",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652751862&idx=1&sn=e4ac5e6fd66142ab0636300516b87ba0",
+    "publishedAt": "2026-12-24T13:18:00+00:00",
     "date": "2026-12-24"
   },
   {
