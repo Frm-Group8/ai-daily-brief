@@ -1,5 +1,104 @@
 [
   {
+    "id": "source-7-d2cab75ce97a6897",
+    "sourceId": 7,
+    "category": "post",
+    "title": "I LOVE Grok integration with FSD v15.2! I said “Hey Grok, take Highway…",
+    "url": "https://x.com/elonmusk/status/2136779545843822695",
+    "publishedAt": "2026-12-26T11:01:57+00:00",
+    "date": "2026-12-26"
+  },
+  {
+    "id": "source-7-d85cf6fde46686f4",
+    "sourceId": 7,
+    "category": "post",
+    "title": "Here's my first 18-minute drive on @Tesla FSD V15.2 tonight. I go over…",
+    "url": "https://x.com/elonmusk/status/2136768397257978193",
+    "publishedAt": "2026-12-26T10:17:39+00:00",
+    "date": "2026-12-26"
+  },
+  {
+    "id": "source-7-95a4de93c5bd7e93",
+    "sourceId": 7,
+    "category": "post",
+    "title": "Ok wait nah Tesla COOKED with this. Here’s 3 minutes of “go there” abu…",
+    "url": "https://x.com/elonmusk/status/2136757403014049814",
+    "publishedAt": "2026-12-26T09:33:58+00:00",
+    "date": "2026-12-26"
+  },
+  {
+    "id": "source-7-92c6fe1dfc932694",
+    "sourceId": 7,
+    "category": "post",
+    "title": "Elon Musk: \"I used to be a huge fan of SNL, but… many, if not most of …",
+    "url": "https://x.com/elonmusk/status/2136756507014475923",
+    "publishedAt": "2026-12-26T09:30:24+00:00",
+    "date": "2026-12-26"
+  },
+  {
+    "id": "source-7-65239566cde7492e",
+    "sourceId": 7,
+    "category": "post",
+    "title": "SpaceX is now using 91% of its rated rack power while training Grok’s …",
+    "url": "https://x.com/elonmusk/status/2136755607969599538",
+    "publishedAt": "2026-12-26T09:26:50+00:00",
+    "date": "2026-12-26"
+  },
+  {
+    "id": "source-7-cb19d5df5cb14c96",
+    "sourceId": 7,
+    "category": "post",
+    "title": "Given that frontier labs will start taxing more heavily and gatekeepin…",
+    "url": "https://x.com/elonmusk/status/2136755329694306484",
+    "publishedAt": "2026-12-26T09:25:44+00:00",
+    "date": "2026-12-26"
+  },
+  {
+    "id": "source-7-80aa48e418e92719",
+    "sourceId": 7,
+    "category": "post",
+    "title": "You can now talk to your Tesla as if you had a professional chauffeur",
+    "url": "https://x.com/elonmusk/status/2136754199035625669",
+    "publishedAt": "2026-12-26T09:21:14+00:00",
+    "date": "2026-12-26"
+  },
+  {
+    "id": "source-7-70535bb0a5d85c4c",
+    "sourceId": 7,
+    "category": "post",
+    "title": "With FSD v15.2 you can now say, “Hey Grok, turn right at the next ligh…",
+    "url": "https://x.com/elonmusk/status/2136746059128766540",
+    "publishedAt": "2026-12-26T08:48:53+00:00",
+    "date": "2026-12-26"
+  },
+  {
+    "id": "source-38-beed189826ae7786",
+    "sourceId": 38,
+    "category": "post",
+    "title": "正面接招GPT-Ada！中国黑马让AI「造世界」：2028提前来了",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652752305&idx=1&sn=d1488d691fb6b0623f313a9bd344d5da",
+    "publishedAt": "2026-12-26T07:05:00+00:00",
+    "date": "2026-12-26"
+  },
+  {
+    "id": "source-38-be74216c8864d397",
+    "sourceId": 38,
+    "category": "post",
+    "title": "AI数学也产能过剩了？费马大定理推广版都没轮上发布！",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652752305&idx=2&sn=34ceb614fb24437db83d67699b2b2004",
+    "publishedAt": "2026-12-26T07:05:00+00:00",
+    "date": "2026-12-26"
+  },
+  {
+    "id": "source-38-60f5bba0cca27f64",
+    "sourceId": 38,
+    "category": "post",
+    "title": "48小时7项突破！从新材料到人造太阳，科学AI迈向自主科研",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652752305&idx=3&sn=594335c5628f0d3edf3128f58e545121",
+    "publishedAt": "2026-12-26T07:05:00+00:00",
+    "date": "2026-12-26"
+  },
+  {
     "id": "source-7-5d2c7c83ffffe396",
     "sourceId": 7,
     "category": "post",
@@ -33,6 +132,42 @@
     "title": "This explains why Grok 4.8 is taking forever to come out, and 4.7 is s…",
     "url": "https://x.com/elonmusk/status/2136666298096767311",
     "publishedAt": "2026-12-26T03:31:57+00:00",
+    "date": "2026-12-26"
+  },
+  {
+    "id": "source-43-f79359ffedd09ab1",
+    "sourceId": 43,
+    "category": "post",
+    "title": "下一代Agent想要打开世界的大门？得需要这把钥匙！",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247973477&idx=1&sn=c1c383bc162c44b13d354d201cc17646",
+    "publishedAt": "2026-12-26T03:30:00+00:00",
+    "date": "2026-12-26"
+  },
+  {
+    "id": "source-43-76fcfabaf3cc26a0",
+    "sourceId": 43,
+    "category": "post",
+    "title": "OpenAI要办学校了，年薪270万招六边形校长",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247973477&idx=3&sn=29d72d4dabfb4217b5244f6eae6b552e",
+    "publishedAt": "2026-12-26T03:30:00+00:00",
+    "date": "2026-12-26"
+  },
+  {
+    "id": "source-43-2abfad0b58ec7cb3",
+    "sourceId": 43,
+    "category": "post",
+    "title": "量子位编辑作者招聘",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247973477&idx=4&sn=ff617f2e0ba9737fd757c3658cb43924",
+    "publishedAt": "2026-12-26T03:30:00+00:00",
+    "date": "2026-12-26"
+  },
+  {
+    "id": "source-43-1cf1ce6cdb4f1965",
+    "sourceId": 43,
+    "category": "post",
+    "title": "让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247973477&idx=2&sn=9ea5d6f4950dfc15b428c8b8c8596e6f",
+    "publishedAt": "2026-12-26T03:30:00+00:00",
     "date": "2026-12-26"
   },
   {
@@ -474,6 +609,15 @@
     "title": "AI下半場苦力出奇跡",
     "url": "https://www.youtube.com/watch?v=Fjg3uR2Vv_Q",
     "publishedAt": "2026-12-25T11:00:22+00:00",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "source-32-a1152187cde45794",
+    "sourceId": 32,
+    "category": "post",
+    "title": "阿里快乐虾米2.0发布， AI音乐从抽卡走向精编",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzOTU0NTQ0MA==&mid=2247563069&idx=1&sn=19252361b9954bc1360d604d40aef16f",
+    "publishedAt": "2026-12-25T09:55:00+00:00",
     "date": "2026-12-25"
   },
   {
@@ -14059,7 +14203,7 @@
     "id": "source-14-822e62f0a7ba5863",
     "sourceId": 14,
     "category": "video",
-    "title": "从&quot;健身芭比&quot;到&quot;女企业家&quot;，帕梅拉有多会&quot;赚&quot;？",
+    "title": "从\"健身芭比\"到\"女企业家\"，帕梅拉有多会\"赚\"？",
     "url": "https://www.youtube.com/watch?v=7oF-JqEtWDU",
     "publishedAt": "2026-06-05T09:23:29+00:00",
     "date": "2026-06-05"
@@ -14103,7 +14247,7 @@
     "id": "source-11-4abcc92762f5a5e9",
     "sourceId": 11,
     "category": "video",
-    "title": "魏哲家為什麼還不翻臉？台積電38年最可怕的對手回來了 #名人商業解密",
+    "title": "魏哲家為什麼還不翻臉？台積電38年最可怕的對手回來了  #名人商業解密",
     "url": "https://www.youtube.com/watch?v=ks6vf2-Yd5Y",
     "publishedAt": "2026-05-08T13:20:35+00:00",
     "date": "2026-05-08"
