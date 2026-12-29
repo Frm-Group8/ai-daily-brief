@@ -1,5 +1,122 @@
 [
   {
+    "id": "source-7-77559bd35b3f99e9",
+    "sourceId": 7,
+    "category": "post",
+    "title": "SpaceX has asked the FCC for permission to launch and operate a new 60…",
+    "url": "https://x.com/elonmusk/status/2137933496748564501",
+    "publishedAt": "2026-12-29T15:27:21+00:00",
+    "date": "2026-12-29"
+  },
+  {
+    "id": "source-7-591793aef9e2c30e",
+    "sourceId": 7,
+    "category": "post",
+    "title": "When you dislike Elon https://video.twimg.com/amplify_video/2137752219…",
+    "url": "https://x.com/elonmusk/status/2137929005051625552",
+    "publishedAt": "2026-12-29T15:09:30+00:00",
+    "date": "2026-12-29"
+  },
+  {
+    "id": "source-7-8747690e1bfeabfe",
+    "sourceId": 7,
+    "category": "post",
+    "title": "𝕏 is growing super fast!",
+    "url": "https://x.com/elonmusk/status/2137927938163269646",
+    "publishedAt": "2026-12-29T15:05:15+00:00",
+    "date": "2026-12-29"
+  },
+  {
+    "id": "source-7-f094a04c7be3835a",
+    "sourceId": 7,
+    "category": "post",
+    "title": "BREAKING: SpaceX seeks FCC approval to bring high-speed connectivity t…",
+    "url": "https://x.com/elonmusk/status/2137927401552355598",
+    "publishedAt": "2026-12-29T15:03:07+00:00",
+    "date": "2026-12-29"
+  },
+  {
+    "id": "source-7-0021789ccab104e4",
+    "sourceId": 7,
+    "category": "post",
+    "title": "I don’t think people fully appreciate the shape of the cost curve for …",
+    "url": "https://x.com/elonmusk/status/2137927355851259990",
+    "publishedAt": "2026-12-29T15:02:57+00:00",
+    "date": "2026-12-29"
+  },
+  {
+    "id": "source-15-25fd84dc18706f05",
+    "sourceId": 15,
+    "category": "video",
+    "title": "How to Stop an Agent From Taking Migration Shortcuts",
+    "url": "https://www.youtube.com/watch?v=2xO9EckDzKE",
+    "publishedAt": "2026-12-29T15:00:08+00:00",
+    "date": "2026-12-29"
+  },
+  {
+    "id": "source-7-97efa7e6ff7c148f",
+    "sourceId": 7,
+    "category": "post",
+    "title": "George Washington woke up one morning at age 67 with a cough. Forty pe…",
+    "url": "https://x.com/elonmusk/status/2137883420240101854",
+    "publishedAt": "2026-12-29T12:08:21+00:00",
+    "date": "2026-12-29"
+  },
+  {
+    "id": "source-7-b60ab7bb4922e6b1",
+    "sourceId": 7,
+    "category": "post",
+    "title": "A truth every young generation must know and be taught in school Brita…",
+    "url": "https://x.com/elonmusk/status/2137882465314439181",
+    "publishedAt": "2026-12-29T12:04:34+00:00",
+    "date": "2026-12-29"
+  },
+  {
+    "id": "source-7-3d5220b3570fb984",
+    "sourceId": 7,
+    "category": "post",
+    "title": "Close to 60% of women aged 30 years old in England are still childless…",
+    "url": "https://x.com/elonmusk/status/2137881559034462392",
+    "publishedAt": "2026-12-29T12:00:58+00:00",
+    "date": "2026-12-29"
+  },
+  {
+    "id": "source-7-b69c0a2917349f2e",
+    "sourceId": 7,
+    "category": "post",
+    "title": "Finalized the FSD v15.2.1 model tonight. Further improvements to speed…",
+    "url": "https://x.com/elonmusk/status/2137878554776109447",
+    "publishedAt": "2026-12-29T11:49:01+00:00",
+    "date": "2026-12-29"
+  },
+  {
+    "id": "source-45-f23ca5964996e4ea",
+    "sourceId": 45,
+    "category": "post",
+    "title": "ArkCLI 一站式 GenMedia：“把梦开出去”",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247525950&idx=2&sn=2925f40f267faa16e9946a206b96452e",
+    "publishedAt": "2026-12-29T10:00:00+00:00",
+    "date": "2026-12-29"
+  },
+  {
+    "id": "source-45-2d638a3ab7ca0662",
+    "sourceId": 45,
+    "category": "post",
+    "title": "从本地存储到弹性存储：火山引擎消息队列 Kafka 版的存储演进",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247525950&idx=1&sn=05b1501fd568da0c7e8f0dfa20e8fd05",
+    "publishedAt": "2026-12-29T10:00:00+00:00",
+    "date": "2026-12-29"
+  },
+  {
+    "id": "source-44-9b9e5387a3062378",
+    "sourceId": 44,
+    "category": "post",
+    "title": "UltraCache：高性能 KV Cache 架构实践",
+    "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649812481&idx=1&sn=35a790428648a30ce26a1753589f6406",
+    "publishedAt": "2026-12-29T09:57:00+00:00",
+    "date": "2026-12-29"
+  },
+  {
     "id": "source-7-9f234346f06947cd",
     "sourceId": 7,
     "category": "post",
@@ -42,6 +159,42 @@
     "title": "Best year ever",
     "url": "https://x.com/elonmusk/status/2137772820138786909",
     "publishedAt": "2026-12-29T04:48:52+00:00",
+    "date": "2026-12-29"
+  },
+  {
+    "id": "source-43-cc2451c4e7c2300e",
+    "sourceId": 43,
+    "category": "post",
+    "title": "量子位编辑作者招聘",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247973949&idx=4&sn=59886f087f49aac0747b0b75e2495fe5",
+    "publishedAt": "2026-12-29T04:31:00+00:00",
+    "date": "2026-12-29"
+  },
+  {
+    "id": "source-43-880566524eb73c5b",
+    "sourceId": 43,
+    "category": "post",
+    "title": "A社无底线！白嫖完开源工具转头就封作者，AlphaFold2作者还质疑Claude会泄密",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247973949&idx=2&sn=7775b45f5209b874d0b720afea8a9a47",
+    "publishedAt": "2026-12-29T04:31:00+00:00",
+    "date": "2026-12-29"
+  },
+  {
+    "id": "source-43-7e9f5bebef912e9b",
+    "sourceId": 43,
+    "category": "post",
+    "title": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247973949&idx=1&sn=ce6a6cc814c2c989744e39899d6bcab0",
+    "publishedAt": "2026-12-29T04:31:00+00:00",
+    "date": "2026-12-29"
+  },
+  {
+    "id": "source-43-0e5730cee08979b9",
+    "sourceId": 43,
+    "category": "post",
+    "title": "一台MacBook就能训机器人，华人博士生开源世界模型新方案",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247973949&idx=3&sn=914e1550c71b79163c4130fb1260abdd",
+    "publishedAt": "2026-12-29T04:31:00+00:00",
     "date": "2026-12-29"
   },
   {
@@ -276,6 +429,15 @@
     "title": "Important to claim your child’s account by Wednesday and let your frie…",
     "url": "https://x.com/elonmusk/status/2137694661947044157",
     "publishedAt": "2026-12-28T23:38:18+00:00",
+    "date": "2026-12-29"
+  },
+  {
+    "id": "source-3-4884fbd19e63d206",
+    "sourceId": 3,
+    "category": "post",
+    "title": "i’ve been programming for almost 20 years, but never actually built an…",
+    "url": "https://x.com/gdb/status/2137635018843603293",
+    "publishedAt": "2026-12-28T19:41:18+00:00",
     "date": "2026-12-29"
   },
   {
@@ -15418,7 +15580,7 @@
     "id": "source-14-822e62f0a7ba5863",
     "sourceId": 14,
     "category": "video",
-    "title": "从&quot;健身芭比&quot;到&quot;女企业家&quot;，帕梅拉有多会&quot;赚&quot;？",
+    "title": "从\"健身芭比\"到\"女企业家\"，帕梅拉有多会\"赚\"？",
     "url": "https://www.youtube.com/watch?v=7oF-JqEtWDU",
     "publishedAt": "2026-06-05T09:23:29+00:00",
     "date": "2026-06-05"
@@ -15462,7 +15624,7 @@
     "id": "source-11-4abcc92762f5a5e9",
     "sourceId": 11,
     "category": "video",
-    "title": "魏哲家為什麼還不翻臉？台積電38年最可怕的對手回來了 #名人商業解密",
+    "title": "魏哲家為什麼還不翻臉？台積電38年最可怕的對手回來了  #名人商業解密",
     "url": "https://www.youtube.com/watch?v=ks6vf2-Yd5Y",
     "publishedAt": "2026-05-08T13:20:35+00:00",
     "date": "2026-05-08"
