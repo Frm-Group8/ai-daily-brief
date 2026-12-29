@@ -1,5 +1,41 @@
 [
   {
+    "id": "source-7-e9117ecd9853cafb",
+    "sourceId": 7,
+    "category": "post",
+    "title": "We are hiring! In my humble opinion, @SpaceXSI is the best place in th…",
+    "url": "https://x.com/elonmusk/status/2137967586050797784",
+    "publishedAt": "2026-12-29T17:42:48+00:00",
+    "date": "2026-12-30"
+  },
+  {
+    "id": "source-7-ca0291897186628c",
+    "sourceId": 7,
+    "category": "post",
+    "title": "“We can ship faster than we can plan” Either speed up so you still pla…",
+    "url": "https://x.com/elonmusk/status/2137951458255589472",
+    "publishedAt": "2026-12-29T16:38:43+00:00",
+    "date": "2026-12-30"
+  },
+  {
+    "id": "source-7-3ceb1df8e3887d03",
+    "sourceId": 7,
+    "category": "post",
+    "title": "Been in software for 25 years and in less than 1 year the entire thing…",
+    "url": "https://x.com/elonmusk/status/2137951440077549711",
+    "publishedAt": "2026-12-29T16:38:39+00:00",
+    "date": "2026-12-30"
+  },
+  {
+    "id": "source-7-1a3a1fcbb7d07497",
+    "sourceId": 7,
+    "category": "post",
+    "title": "After independence, the Zimbabwean government sold farms and pocketed …",
+    "url": "https://x.com/elonmusk/status/2137941335806246999",
+    "publishedAt": "2026-12-29T15:58:30+00:00",
+    "date": "2026-12-29"
+  },
+  {
     "id": "source-7-77559bd35b3f99e9",
     "sourceId": 7,
     "category": "post",
@@ -52,6 +88,15 @@
     "url": "https://www.youtube.com/watch?v=2xO9EckDzKE",
     "publishedAt": "2026-12-29T15:00:08+00:00",
     "date": "2026-12-29"
+  },
+  {
+    "id": "gemini-2270658696fa7f50",
+    "category": "product",
+    "sourceId": 22,
+    "date": "2026-12-29",
+    "publishedAt": "2026-12-29T15:00:00+00:00",
+    "title": "60 of our biggest announcements in 2026",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/"
   },
   {
     "id": "source-7-97efa7e6ff7c148f",
@@ -195,6 +240,33 @@
     "title": "一台MacBook就能训机器人，华人博士生开源世界模型新方案",
     "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247973949&idx=3&sn=914e1550c71b79163c4130fb1260abdd",
     "publishedAt": "2026-12-29T04:31:00+00:00",
+    "date": "2026-12-29"
+  },
+  {
+    "id": "source-38-e5b7a55ffb567609",
+    "sourceId": 38,
+    "category": "post",
+    "title": "OpenAI要开始卖芯片了",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652753138&idx=2&sn=25605406272f45c1380488ed72a77230",
+    "publishedAt": "2026-12-29T04:28:00+00:00",
+    "date": "2026-12-29"
+  },
+  {
+    "id": "source-38-af9abde16bae32ed",
+    "sourceId": 38,
+    "category": "post",
+    "title": "会答题、能预测，机器人还是做不成？18家高校联合发布RoboQuiz1.0",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652753138&idx=3&sn=6adb45a9510129d60bdefacc88fbf863",
+    "publishedAt": "2026-12-29T04:28:00+00:00",
+    "date": "2026-12-29"
+  },
+  {
+    "id": "source-38-1bb6d49e85e923af",
+    "sourceId": 38,
+    "category": "post",
+    "title": "全盘托出！昇腾破百万后，openPangu把「国芯训国模」秘籍全开源了",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652753138&idx=1&sn=8edaab7a3777eeca10f5ccf0e70f0cda",
+    "publishedAt": "2026-12-29T04:28:00+00:00",
     "date": "2026-12-29"
   },
   {
