@@ -1,5 +1,95 @@
 [
   {
+    "id": "source-7-2991444460518b04",
+    "sourceId": 7,
+    "category": "post",
+    "title": "💯",
+    "url": "https://x.com/elonmusk/status/2138387477874213348",
+    "publishedAt": "2026-12-30T21:31:18+00:00",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "source-7-bfd6320356e71bdc",
+    "sourceId": 7,
+    "category": "post",
+    "title": "Important context for the @nytimes article about SpaceX and Claude: th…",
+    "url": "https://x.com/elonmusk/status/2138383700958064700",
+    "publishedAt": "2026-12-30T21:16:18+00:00",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "source-7-fc308be03317dd73",
+    "sourceId": 7,
+    "category": "post",
+    "title": "Yeah",
+    "url": "https://x.com/elonmusk/status/2138377405211246993",
+    "publishedAt": "2026-12-30T20:51:17+00:00",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "source-7-084dbc2194b71188",
+    "sourceId": 7,
+    "category": "post",
+    "title": "On December 30, 2019, Elon Musk shared this animation of SpaceX’s firs…",
+    "url": "https://x.com/elonmusk/status/2138377239934992497",
+    "publishedAt": "2026-12-30T20:50:37+00:00",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "source-7-834bed2bf5d67f32",
+    "sourceId": 7,
+    "category": "post",
+    "title": "https://pbs.twimg.com/media/Ha0HgEuaEAAXMvR.jpg",
+    "url": "https://x.com/elonmusk/status/2138376216063123701",
+    "publishedAt": "2026-12-30T20:46:33+00:00",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "source-3-8949637d5040ff1b",
+    "sourceId": 3,
+    "category": "post",
+    "title": "skydive for small businesses:",
+    "url": "https://x.com/gdb/status/2138374030289772571",
+    "publishedAt": "2026-12-30T20:37:52+00:00",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "source-7-538d39355cec3528",
+    "sourceId": 7,
+    "category": "post",
+    "title": "Open your eyes, New York Times lies.",
+    "url": "https://x.com/elonmusk/status/2138370332847153632",
+    "publishedAt": "2026-12-30T20:23:11+00:00",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "source-7-7feeaeb8a9276733",
+    "sourceId": 7,
+    "category": "post",
+    "title": "2023: The New York Times said 𝕏 was unlikely to survive under Elon Mus…",
+    "url": "https://x.com/elonmusk/status/2138370175477170401",
+    "publishedAt": "2026-12-30T20:22:33+00:00",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "source-7-838b7b9fdc0fa84a",
+    "sourceId": 7,
+    "category": "post",
+    "title": "Make sure to claim your child’s account!",
+    "url": "https://x.com/elonmusk/status/2138338241606565984",
+    "publishedAt": "2026-12-30T18:15:39+00:00",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "source-7-62e3354bf38f2d38",
+    "sourceId": 7,
+    "category": "post",
+    "title": "I kinda miss the mad ramblings of Dan O’Dowd. Is he still alive?",
+    "url": "https://x.com/elonmusk/status/2138331916348661985",
+    "publishedAt": "2026-12-30T17:50:31+00:00",
+    "date": "2026-12-31"
+  },
+  {
     "id": "source-7-2afa44b1a5407995",
     "sourceId": 7,
     "category": "post",
@@ -324,6 +414,15 @@
     "date": "2026-12-30"
   },
   {
+    "id": "source-37-76912dc329cf8f63",
+    "sourceId": 37,
+    "category": "post",
+    "title": "把 AI Coding 用在淘宝交易研发里：我们踩过的 4 个坑",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzAxNDEwNjk5OQ==&mid=2650547666&idx=1&sn=fad0b62fb3a4726416e03d0f331dc089",
+    "publishedAt": "2026-12-30T07:32:00+00:00",
+    "date": "2026-12-30"
+  },
+  {
     "id": "source-38-e32d2d0dacc494fc",
     "sourceId": 38,
     "category": "post",
@@ -384,6 +483,15 @@
     "title": "Does That Citation Actually Support the Claim?",
     "url": "https://www.youtube.com/watch?v=-_28WKcY1Gk",
     "publishedAt": "2026-12-30T03:00:19+00:00",
+    "date": "2026-12-30"
+  },
+  {
+    "id": "source-46-a1d22080026243db",
+    "sourceId": 46,
+    "category": "post",
+    "title": "开放模型加速科学研究：科研工作者如何使用 Kimi？",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzcwMjM3ODEzOA==&mid=2247488191&idx=1&sn=46a94ece6d45cbba22a6f981178d876b",
+    "publishedAt": "2026-12-30T02:06:00+00:00",
     "date": "2026-12-30"
   },
   {
