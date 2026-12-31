@@ -1,5 +1,41 @@
 [
   {
+    "id": "source-7-763ce746255e4555",
+    "sourceId": 7,
+    "category": "post",
+    "title": "“The test of friendship is who supports you when the chips are down an…",
+    "url": "https://x.com/elonmusk/status/2138675802698912212",
+    "publishedAt": "2026-12-31T16:37:00+00:00",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "source-7-909c2d63886cc2ab",
+    "sourceId": 7,
+    "category": "post",
+    "title": "Try FSD!",
+    "url": "https://x.com/elonmusk/status/2138675025976635441",
+    "publishedAt": "2026-12-31T16:33:55+00:00",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "source-7-849cecc0c5cdba40",
+    "sourceId": 7,
+    "category": "post",
+    "title": "BREAKING 🚨 George Soros is handing control of his $28 BILLION family o…",
+    "url": "https://x.com/elonmusk/status/2138673165933097340",
+    "publishedAt": "2026-12-31T16:26:32+00:00",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "source-15-0f0f12bb749bc61e",
+    "sourceId": 15,
+    "category": "video",
+    "title": "Why Search Breaks When an Agent Writes the Query",
+    "url": "https://www.youtube.com/watch?v=IVWK9njNV7o",
+    "publishedAt": "2026-12-31T15:00:23+00:00",
+    "date": "2026-12-31"
+  },
+  {
     "id": "source-3-5a0b948a92409a65",
     "sourceId": 3,
     "category": "post",
@@ -105,6 +141,33 @@
     "title": "Working self-driving makes trains and busses ~obsolete from a convenie…",
     "url": "https://x.com/elonmusk/status/2138492669060157498",
     "publishedAt": "2026-12-31T04:29:18+00:00",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "source-38-347d834890f96879",
+    "sourceId": 38,
+    "category": "post",
+    "title": "老黄对医疗AI的判断，让京东健康干出了眉目！",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652753597&idx=1&sn=99912d6733082df4a813f61ba8433902",
+    "publishedAt": "2026-12-31T04:26:00+00:00",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "source-38-26289076b91125cf",
+    "sourceId": 38,
+    "category": "post",
+    "title": "Anthropic承认了：Claude「木马」已经入侵苹果和安卓手机",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652753597&idx=2&sn=7e7c8a841b3d4f8d2fbab8c27b1b89e1",
+    "publishedAt": "2026-12-31T04:26:00+00:00",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "source-38-041dfb07886ae19b",
+    "sourceId": 38,
+    "category": "post",
+    "title": "别再单聊窗口了！AI时代的最后一个工作台已开源，专攻多任务",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652753597&idx=3&sn=56a9f9deb9f3d8dffb973c8c1de6ebe2",
+    "publishedAt": "2026-12-31T04:26:00+00:00",
     "date": "2026-12-31"
   },
   {
